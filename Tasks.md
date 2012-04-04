@@ -1,6 +1,7 @@
 # Translation English
 * DONE - SIA 405 Abwasser
-* VSA-DSS
+* 4.4.2012 - VSA-DSS - Einzugsgebiete (Catchement areas) - directly on Metadabase
+* Rest of VSA-DSSS
 * VSA-KEK
 * other extensions
  
@@ -16,10 +17,18 @@
 * 20.5.2012 - STANDARD OID (AN)
 * 31.5.2012 ? - Communication between PostGIS and Postgres
 
-# User Interface
-
 # Importing existing data
 * Import Transferdatensatz SIA 405 Abwasser to DABASE -> Import in Postgres (KF)
 * Import project Fischer Ing DABASE -> Import in Postgres (KF)
+
 # Visualize existing data
-* Data from Fischer Ing. (KF)
+* from mid May on - Data from Fischer Ing. (KF)
+
+# User Interface
+* Translation of workflow paper (DR with Roger Maurer (RM))
+* One to many relations - is not solved yet - Problem of QGIS (AN with Jürgen Fischer)
+* 4.4.2012 - Introduction from (DR) for UK and KF
+* First draft based on Workflow paper (UK) with support of DR
+
+# Export Interface from QGEP to SWMM
+* EPA SWMM Downloads - http://www.chiwater.com/Software/SWMM/swmmdownload.asp
