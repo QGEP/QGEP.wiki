@@ -1,7 +1,9 @@
 # Translation English
 * DONE - SIA 405 Abwasser
-* 4.4.2012 - VSA-DSS - Einzugsgebiete (Catchement areas) - directly on Metadabase
-* Rest of VSA-DSSS
+* 4.4.2012 - VSA-DSS - Einzugsgebiete (Catchement areas) - directly on Metadabase (SB, AN)
+* 16.4.2012 - Organisation - Subclasses (SB)
+* 20.5.2012 - Ueberlauf etc. (SB and others)
+* Rest of VSA-DSSS 
 * VSA-KEK
 * other extensions
  
@@ -12,6 +14,7 @@
 * 13.4.2012 - Values Code als INSERT Statement ergänzen (ID von Metadatenbank) (SB)
 * 16.4.2012 - Run SQL Create Statement (AN, DR) - Create Doku for all
 * 16.4.2012 - Create Diagramm
+
 
 # Implementation Incremental mechanism on Postgres
 * 20.5.2012 - STANDARD OID (AN)
@@ -29,6 +32,11 @@
 * One to many relations - is not solved yet - Problem of QGIS (AN with Jürgen Fischer)
 * 4.4.2012 - Introduction from (DR) for UK and KF
 * First draft based on Workflow paper (UK) with support of DR
+* August - Language Files for GUI - do at the end, when GUI is working
 
 # Export Interface from QGEP to SWMM
 * EPA SWMM Downloads - http://www.chiwater.com/Software/SWMM/swmmdownload.asp
+
+# Tracking of changes (Mutationen)
+* Option a) VSA-DSS MUTATION Table - with Triggers from Postgis
+* Option b) Role back system with a flag DELETED in each Table
