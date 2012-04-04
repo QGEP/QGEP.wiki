@@ -33,6 +33,7 @@
 * 4.4.2012 - Introduction from (DR) for UK and KF
 * First draft based on Workflow paper (UK) with support of DR
 * August - Language Files for GUI - do at the end, when GUI is working
+* Include Construction Tools - e.g. "Intersect it" https://github.com/3nids/intersectit/wiki
 
 # Export Interface from QGEP to SWMM
 * EPA SWMM Downloads - http://www.chiwater.com/Software/SWMM/swmmdownload.asp
