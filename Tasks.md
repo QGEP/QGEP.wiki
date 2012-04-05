@@ -41,4 +41,4 @@
 
 # Tracking of changes (Mutationen)
 * Option a) VSA-DSS MUTATION Table - with Triggers from Postgis
-* Option b) Role back system with a flag DELETED in each Table
+* Option b) Roll back system with a new row entry for each modification of a feature
