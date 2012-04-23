@@ -1,19 +1,19 @@
 # Tasks
 # Translation English
 * DONE - SIA 405 Abwasser
-* 4.4.2012 - VSA-DSS - Einzugsgebiete (Catchement areas) - directly on Metadabase (SB, AN)
-* 16.4.2012 - Organisation - Subclasses (SB)
+* DONE 4.4.2012 - VSA-DSS - Einzugsgebiete (Catchement areas) - directly on Metadabase (SB, AN)
+* DONE 16.4.2012 - Organisation - Subclasses (SB)
 * 20.5.2012 - Ueberlauf etc. (SB and others)
 * Rest of VSA-DSSS 
 * VSA-KEK
 * other extensions
  
 # SQL Create Statement:
-* 13.4.2012 - Foreign Keys (SB)
-* 13.4.2012 - Geometry Tables (SB) - Input from (DR) - exact code
-* 13.4.2012 - Temporary OID (STANDARD OID VARCHAR*16)
-* 13.4.2012 - Values Code als INSERT Statement ergänzen (ID von Metadatenbank) (SB)
-* 16.4.2012 - Run SQL Create Statement (AN, DR) - Create Doku for all
+* DONE 13.4.2012 - Foreign Keys (SB)
+* DONE 13.4.2012 - Geometry Tables (SB) - Input from (DR) - exact code
+* DONE 13.4.2012 - Temporary OBJ_ID (STANDARD OID VARCHAR*16)
+* DONE 13.4.2012 - Values Code als INSERT Statement ergänzen (ID von Metadatenbank) (SB)
+* IN PROGRES 16.4.2012 - Run SQL Create Statement (AN, DR) - Create Doku for all
 * 16.4.2012 - Create Diagramm
 
 
