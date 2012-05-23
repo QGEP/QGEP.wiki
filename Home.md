@@ -7,8 +7,9 @@
 see also the open issues
 
 ## Project Members
-* Stefan Burckhardt (SJB)
-* Konradin Fischer (Fischer Ingenieure)
-* Marco Hugentobler (Sourcepole)
-* Andreas Neumann (Uster)
+* Stefan Burckhardt (SJB, Zürich)
+* Konradin Fischer (Fischer Ingenieure, Arbon)
+* Marco Hugentobler (Sourcepole, Zürich)
+* Urs Kaufmann (Spring Ing, Thun)
+* Andreas Neumann (Stadt Uster)
 * Denis Rouzaud (SIGE, Vevey)
