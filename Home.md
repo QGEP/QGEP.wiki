@@ -4,7 +4,7 @@
 * Thursday, May 24 2012; 13:15-16:15 (or longer) 
 
 ## Tasks
-see [Task List](Tasks)
+see [Task List](wiki/Tasks)
 
 ## Project Members
 * Stefan Burckhardt (SJB, Zürich)
