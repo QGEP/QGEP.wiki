@@ -14,12 +14,16 @@
 * DONE 13.4.2012 - Temporary OBJ_ID (STANDARD OID VARCHAR*16)
 * DONE 13.4.2012 - Values Code als INSERT Statement ergänzen (ID von Metadatenbank) (SB)
 * IN PROGRES 16.4.2012 - Run SQL Create Statement (AN, DR) - Create Doku for all
-* 16.4.2012 - Create Diagramm
-
+* DONE 16.4.2012 - Create Diagramm
+* Improvments of Diagramm (DR)
+* New Indexes (AN)
+* Text-Classes (SB)
+* Historie tracking (DR)
+* Shortcut list for tablenames (SB)
 
 # Implementation Incremental mechanism on Postgres
 * 20.5.2012 - STANDARD OID (AN)
-* 31.5.2012 ? - Communication between PostGIS and Postgres
+* 31.5.2012 - Communication between PostGIS and QGIS
 
 # Importing existing data
 * Import Transferdatensatz SIA 405 Abwasser to DABASE -> Import in Postgres (KF)
@@ -35,6 +39,7 @@
 * First draft based on Workflow paper (UK) with support of DR
 * August - Language Files for GUI - do at the end, when GUI is working
 * Include Construction Tools - e.g. "Intersect it" https://github.com/3nids/intersectit/wiki
+* Forms, Requierments (AN, DR) Quotation (MH)
 
 # Export Interface from QGEP to SWMM
 * EPA SWMM Downloads - http://www.chiwater.com/Software/SWMM/swmmdownload.asp
