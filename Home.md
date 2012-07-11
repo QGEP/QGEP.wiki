@@ -2,7 +2,7 @@
 
 ## Meetings
 * Wednesday, August 22 2012, 9:15
-* Wednesday, July 11 2012, 9:15
+* [Wednesday, July 11 2012](wiki/Meeting_2012-07-11), 9:15
 * [Thursday, May 24 2012](wiki/Meeting_2012-05-24); 13:15-16:15 (or longer) 
 
 ## Tasks
