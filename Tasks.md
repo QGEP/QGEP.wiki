@@ -20,6 +20,8 @@
 * Text-Classes (SB)
 * DELAYED Historie tracking (DR)
 * DONE 11.7.2012 Shortcut list for tablenames (SB)
+* sql for views: INTERLIS Import with ICS (SB)
+* docu for sql execution order (AN)
 
 # Implementation Incremental mechanism on Postgres
 * 20.5.2012 - IN PROGRES STANDARD OID (AN)
