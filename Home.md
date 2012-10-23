@@ -1,7 +1,7 @@
 # QGEP Project
 
 ## Meetings
-# Wednesday, October 24, 2012, Zürich, 9:15 - 12:15
+* Wednesday, October 24, 2012, Zürich, 9:15 - 12:15
 * Thursday, 27 September 26 2012, Bern, 12:00 with Lunch (AN Checks location)
 * [Wednesday, August 22 2012](wiki/Meeting_2012-08-22), 9:15
 * [Wednesday, July 11 2012](wiki/Meeting_2012-07-11), 9:15
