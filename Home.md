@@ -17,3 +17,4 @@ see [Task List](wiki/Tasks)
 * Urs Kaufmann (Spring Ing, Thun)
 * Andreas Neumann (Stadt Uster)
 * Denis Rouzaud (SIGE, Vevey)
+* Matthias Kuhn
