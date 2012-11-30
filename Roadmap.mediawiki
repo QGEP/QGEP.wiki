@@ -1,0 +1,10 @@
+{|
+!  Version    !!   Details   !!   Date   !!   Sponsor
+|-
+|   0.5    ||   Screen representation of profiles     ||   31.12.2012     ||   [http://www.uster.ch/de/verwaltung/unterinstanzen/?amt_id=8127 City of Uster]
+|-
+|   0.8   || Integrate print composer ||  28.2.2012     ||   City of Uster?
+|
+|-
+|   1.0   || Full edit support ||  Q2, 2012     ||   Uster, Vevey, Morges?
+|}
