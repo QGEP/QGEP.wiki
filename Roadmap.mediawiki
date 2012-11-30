@@ -5,5 +5,5 @@
 |-
 |   0.8   || Integrate print composer ||  28.2.2012     ||   open  ||  City of Uster?
 |-
-|   1.0   || Full edit support ||  Q2, 2012     ||   open  ||   Uster, Vevey, Morges?
+|   1.0   || Full edit support ||  Q2, 2012     ||   open  ||   Uster? Vevey? Morges?
 |}
