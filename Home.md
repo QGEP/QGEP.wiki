@@ -20,4 +20,6 @@ see [Task List](wiki/Tasks)
 * Matthias Kuhn
 
 ## Documents
-* [History logging](https://docs.google.com/document/d/141FUL4uqjmUo58EIgSGxEF5XoEKgW_rB3Wt7yMn-pqw/edit)
+* [https://docs.google.com/document/d/141FUL4uqjmUo58EIgSGxEF5XoEKgW_rB3Wt7yMn-pqw/edit](History logging)
+* [https://docs.google.com/document/d/1dL965ky4OoyeN9fEcqP9SWHVeQxTj1IFkBrEXTUBZuY/edit](Dual view - item browsing)
+* [https://docs.google.com/document/d/1ThnQu3liL-07MGrTFgX7_9PuCS8pTmIH7ZqiHpWND2s/edit](Nested forms)
