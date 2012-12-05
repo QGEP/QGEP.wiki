@@ -20,4 +20,4 @@ see [Task List](wiki/Tasks)
 * Matthias Kuhn
 
 ## Documents
-* [https://docs.google.com/document/d/141FUL4uqjmUo58EIgSGxEF5XoEKgW_rB3Wt7yMn-pqw/edit](History logging)
+* [History logging](https://docs.google.com/document/d/141FUL4uqjmUo58EIgSGxEF5XoEKgW_rB3Wt7yMn-pqw/edit)
