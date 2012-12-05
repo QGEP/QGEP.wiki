@@ -18,3 +18,6 @@ see [Task List](wiki/Tasks)
 * Andreas Neumann (Stadt Uster)
 * Denis Rouzaud (SIGE, Vevey)
 * Matthias Kuhn
+
+## Documents
+* [https://docs.google.com/document/d/141FUL4uqjmUo58EIgSGxEF5XoEKgW_rB3Wt7yMn-pqw/edit](History logging)
