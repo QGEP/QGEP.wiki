@@ -1,7 +1,7 @@
 # QGEP Project
 
 ## Meetings
-* [Wednesday, December 5, 2012](wiki/Meeting_2012_10_24), Zürich, 12:45 - 17:00
+* [Wednesday, December 5, 2012](wiki/Meeting_2012_12_05), Zürich, 12:45 - 17:00
 * [Wednesday, October 24, 2012](wiki/Meeting_2012_10_24), Zürich, 9:15 - 12:15
 * [Wednesday, August 22 2012](wiki/Meeting_2012-08-22), Zürich, 9:15
 * [Wednesday, July 11 2012](wiki/Meeting_2012-07-11), Zürich, 9:15
