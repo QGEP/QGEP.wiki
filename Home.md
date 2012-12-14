@@ -1,5 +1,8 @@
 # QGEP Project
 
+## Repository
+http://qgis.vitu.ch/plugins/plugins.xml
+
 ## Meetings
 * [Wednesday, December 5, 2012](wiki/Meeting_2012_12_05), Zürich, 12:45 - 17:00
 * [Wednesday, October 24, 2012](wiki/Meeting_2012_10_24), Zürich, 9:15 - 12:15
