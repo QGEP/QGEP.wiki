@@ -4,6 +4,7 @@
 http://qgis.vitu.ch/plugins/plugins.xml
 
 ## Meetings
+* [Thursday, January 24, 2013](wiki/Meeting_2013_01_24), Zürich, 12:45 - 16:00
 * [Wednesday, December 5, 2012](wiki/Meeting_2012_12_05), Zürich, 12:45 - 17:00
 * [Wednesday, October 24, 2012](wiki/Meeting_2012_10_24), Zürich, 9:15 - 12:15
 * [Wednesday, August 22 2012](wiki/Meeting_2012-08-22), Zürich, 9:15
