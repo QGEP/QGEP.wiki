@@ -10,7 +10,7 @@ http://qgis.vitu.ch/plugins/plugins.xml
 * [Wednesday, October 24, 2012](wiki/Meeting_2012_10_24), Zürich, 9:15 - 12:15
 * [Wednesday, August 22 2012](wiki/Meeting_2012-08-22), Zürich, 9:15
 * [Wednesday, July 11 2012](wiki/Meeting_2012-07-11), Zürich, 9:15
-* [Thursday, May 24 2012](wiki/Meeting_2012-05-24); Zürich, 13:15-16:15 (or longer) 
+* [Thursday, May 24 2012](wiki/Meeting_2012-05-24); Zürich, 13:15-16:15
 
 ## Tasks
 see [Task List](wiki/Tasks)
