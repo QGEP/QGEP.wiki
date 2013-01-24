@@ -17,7 +17,7 @@ see [Task List](wiki/Tasks)
 ## Project Members
 * Stefan Burckhardt (SJiB, Zürich)
 * Konradin Fischer (Fischer Ingenieure, Arbon)
-* Marco Hugentobler (Sourcepole, Zürich)
+* Horst Düster (Sourcepole, Zürich)
 * Urs Kaufmann (Spring Ing, Thun)
 * Andreas Neumann (Stadt Uster)
 * Denis Rouzaud (SIGE, Vevey)
