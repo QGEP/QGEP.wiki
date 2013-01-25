@@ -19,7 +19,7 @@ see [Task List](wiki/Tasks)
 * Stefan Burckhardt (SJiB, Zürich)
 * Konradin Fischer (Fischer Ingenieure, Arbon)
 * Horst Düster (Sourcepole, Zürich)
-* Urs Kaufmann (Spring Ing, Thun)
+* Urs Kaufmann (Holinger, Thun)
 * Andreas Neumann (Stadt Uster)
 * Denis Rouzaud (SIGE, Vevey)
 * Matthias Kuhn
