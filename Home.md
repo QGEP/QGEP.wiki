@@ -19,7 +19,7 @@ see [Task List](wiki/Tasks)
 
 ## Project Members
 * Stefan Burckhardt (SJiB, Zürich)
-* Konradin Fischer (Fischer Ingenieure, Arbon)
+* Konradin Fischer (Fischer Ingenieure AG, Arbon)
 * Horst Düster (Sourcepole, Zürich)
 * Urs Kaufmann (Holinger, Thun)
 * Andreas Neumann (Stadt Uster)
