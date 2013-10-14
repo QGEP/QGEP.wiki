@@ -4,7 +4,7 @@
 http://qgis.vitu.ch/plugins/plugins.xml
 
 ## Meetings
-* [Monday September 2, 2013] (wiki/Meeting-2013-09-02) 13:45, Sourcepole
+* [Tuesday October 15, 2013] (wiki/Meeting-2013-09-02) 13:45, Sourcepole
 * [Thursday, April 4, 2013](wiki/Meeting-2013-04-04), Zürich, 9:15 - 13:15, [Sourcepole] (http://www.sourcepole.ch/firma) 
 * [Thursday, March 7, 2013](wiki/Meeting-2013-03-07), Zürich, 9:15 - 12:00, [Sourcepole]  (http://www.sourcepole.ch/firma) / [Google Maps](http://maps.google.ch/maps?q=Weberstrasse+5+CH-8004+Z%C3%BCrich&hl=de&ie=UTF8&sll=46.813187,8.22421&sspn=2.665451,5.817261&hnear=Weberstrasse+5,+Kreis+4,+8004+Z%C3%BCrich&t=m&z=16)
 * [Thursday, January 24, 2013](wiki/Meeting-2013-01-24), Zürich, 12:45 - 16:00
