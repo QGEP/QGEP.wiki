@@ -32,6 +32,7 @@ see [Task List](wiki/Tasks)
 * [Nested forms](https://docs.google.com/document/d/1ThnQu3liL-07MGrTFgX7_9PuCS8pTmIH7ZqiHpWND2s/edit)
 
 ## Papers
+* [QGIS 2.0 "Dufour" - all the cool new stuff] (http://gis.uster.ch/dokumentation/publikationen/qgis-2-0-dufour-all-the-cool-new-stuff) and [QGIS Server and Web Client] (http://gis.uster.ch/dokumentation/publikationen/qgis-server-and-web-client-foss4g-2013-slides), FOSS4G2013
 * Nutzung von Opensource GIS für Fachschale Abwasser/GEP - [Aqua Urbanica] (http://portal.tugraz.at/portal/page/portal/TU_Graz/Einrichtungen/Institute/Homepages/i2150/veranst/aqua_urbanica/programm)
 * [Das QGEP Abwasser Projekt FOSSGIS 2013, Rapperswil]  http://www.fossgis.de/konferenz/2013/programm/track/Vortr%C3%A4ge%20(GIS)/532.de.html
 * [QGIS-Formulare, Aktionen und DB-Relationen] (http://www.fossgis.de/konferenz/2013/programm/events/615.de.html)
