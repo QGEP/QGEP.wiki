@@ -18,12 +18,12 @@ http://qgis.vitu.ch/plugins/plugins.xml
 see [Task List](wiki/Tasks)
 
 ## Project Members
-* Stefan Burckhardt (SJiB, Zürich)
-* Konradin Fischer (Fischer Ingenieure AG, Arbon)
-* Horst Düster (Sourcepole, Zürich)
-* Urs Kaufmann (Holinger, Thun)
-* Andreas Neumann (Stadt Uster)
-* Denis Rouzaud (SIGE, Vevey)
+* Stefan Burckhardt ([SJiB] (http://www.sjib.ch), Zürich)
+* Konradin Fischer ([Fischer Ingenieure AG](http://www.fischering.ch/), Arbon)
+* Horst Düster ([Sourcepole](http://www.sourcepole.ch), Zürich)
+* Urs Kaufmann ([Holinger](http://www.holinger.com/index.php?id=1458), Thun)
+* Andreas Neumann ([Stadt Uster](http://gis.uster.ch/))
+* Denis Rouzaud ([SIGE](http://www.sige.ch/), Vevey)
 * Matthias Kuhn
 
 ## Documents
