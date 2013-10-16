@@ -34,4 +34,5 @@ see [Task List](wiki/Tasks)
 ## Papers
 * Nutzung von Opensource GIS für Fachschale Abwasser/GEP - [Aqua Urbanica] (http://portal.tugraz.at/portal/page/portal/TU_Graz/Einrichtungen/Institute/Homepages/i2150/veranst/aqua_urbanica/programm)
 * [Das QGEP Abwasser Projekt FOSSGIS 2013, Rapperswil]  http://www.fossgis.de/konferenz/2013/programm/track/Vortr%C3%A4ge%20(GIS)/532.de.html
+* [QGIS-Formulare, Aktionen und DB-Relationen] http://www.fossgis.de/konferenz/2013/programm/events/615.de.html
 * [Das QuantumGIS (QGIS) Projekt - GeoForum 2013 Basel Land in Sissach] (http://www.geo.bl.ch/fileadmin/user_upload/geoForum/2013_05/4_GeoForum_QGIS.pdf)
