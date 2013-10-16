@@ -30,3 +30,8 @@ see [Task List](wiki/Tasks)
 * [History logging](https://docs.google.com/document/d/141FUL4uqjmUo58EIgSGxEF5XoEKgW_rB3Wt7yMn-pqw/edit)
 * [Dual view - item browsing](https://docs.google.com/document/d/1dL965ky4OoyeN9fEcqP9SWHVeQxTj1IFkBrEXTUBZuY/edit)
 * [Nested forms](https://docs.google.com/document/d/1ThnQu3liL-07MGrTFgX7_9PuCS8pTmIH7ZqiHpWND2s/edit)
+
+## Papers
+* Nutzung von Opensource GIS für Fachschale Abwasser/GEP - [Aqua Urbanica] (http://portal.tugraz.at/portal/page/portal/TU_Graz/Einrichtungen/Institute/Homepages/i2150/veranst/aqua_urbanica/programm)
+* [Das QGEP Abwasser Projekt FOSSGIS 2013, Rapperswil] (http://www.fossgis.de/konferenz/2013/programm/track/Vortr%C3%A4ge%20(GIS)/532.de.html)
+* [Das QuantumGIS (QGIS) Projekt - GeoForum 2013 Basel Land in Sissach] (http://www.geo.bl.ch/fileadmin/user_upload/geoForum/2013_05/4_GeoForum_QGIS.pdf)
