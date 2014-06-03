@@ -4,6 +4,7 @@
 http://qgis.vitu.ch/plugins/plugins.xml
 
 ## Meetings
+* Coming: Thursday July 17, 2014 09:15, Sourcepole
 * [Monday June 02, 2014] (wiki/Meeting-2014-06-02) 09:15, Sourcepole
 * [Tuesday April 15, 2014] (wiki/Meeting-2014-03-11) 09:15, Sourcepole
 * [Tuesday March 11, 2014] (wiki/Meeting-2014-03-11) 09:15, Sourcepole
