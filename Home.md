@@ -13,11 +13,11 @@ http://qgis.vitu.ch/plugins/plugins.xml
 * [Thursday, April 4, 2013](wiki/Meeting-2013-04-04), Zürich, 9:15 - 13:15, [Sourcepole] (http://www.sourcepole.ch/firma) 
 * [Thursday, March 7, 2013](wiki/Meeting-2013-03-07), Zürich, 9:15 - 12:00, [Sourcepole]  (http://www.sourcepole.ch/firma) / [Google Maps](http://maps.google.ch/maps?q=Weberstrasse+5+CH-8004+Z%C3%BCrich&hl=de&ie=UTF8&sll=46.813187,8.22421&sspn=2.665451,5.817261&hnear=Weberstrasse+5,+Kreis+4,+8004+Z%C3%BCrich&t=m&z=16)
 * [Thursday, January 24, 2013](wiki/Meeting-2013-01-24), Zürich, 12:45 - 16:00
-* [Wednesday, December 5, 2012](wiki/Meeting_2012_12_05), Zürich, 12:45 - 17:00
-* [Wednesday, October 24, 2012](wiki/Meeting_2012_10_24), Zürich, 9:15 - 12:15
-* [Wednesday, August 22 2012](wiki/Meeting_2012-08-22), Zürich, 9:15
-* [Wednesday, July 11 2012](wiki/Meeting_2012-07-11), Zürich, 9:15
-* [Thursday, May 24 2012](wiki/Meeting_2012-05-24); Zürich, 13:15-16:15
+* [Wednesday, December 5, 2012](wiki/Meeting-2012-12-05), Zürich, 12:45 - 17:00
+* [Wednesday, October 24, 2012](wiki/Meeting-2012-10-24), Zürich, 9:15 - 12:15
+* [Wednesday, August 22 2012](wiki/Meeting-2012-08-22), Zürich, 9:15
+* [Wednesday, July 11 2012](wiki/Meeting-2012-07-11), Zürich, 9:15
+* [Thursday, May 24 2012](wiki/Meeting-2012-05-24); Zürich, 13:15-16:15
 
 ## Tasks
 see [Task List](wiki/Tasks)
