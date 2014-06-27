@@ -1,12 +1,12 @@
 {|
 !  Version    !!   Details   !!   Date   !!   Status   !!   Sponsor
 |-
-|   0.5    ||   Screen representation of profiles     ||   31.12.2012     ||   almost done   ||[http://www.uster.ch/de/verwaltung/unterinstanzen/?amt_id=8127 City of Uster]
+|   0.5    ||   Screen representation of profiles     ||   31.12.2012     ||   done   ||[http://www.uster.ch/de/verwaltung/unterinstanzen/?amt_id=8127 City of Uster]
 |-
-|   0.8   || Attribute editor (dual view) ||  1.2.2013     ||   open  ||  Vevey?
+|   0.8   || Attribute editor (dual view) ||  1.2.2013     ||   done  ||  SIGE
 |-
 |   1.0   || Full edit support
-Attribut editor (Relationen) ||  March, 2013     ||   open  ||   Uster? Vevey? Morges?
+Attribut editor (Relationen) ||  March, 2013     ||   done  ||   SIGE, Morges, QGIS UG CH
 |-
 |   1.2   || Integration in print composer ||  May, 2013     ||   open  ||  City of Uster
 |-
