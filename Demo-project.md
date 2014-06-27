@@ -19,3 +19,6 @@ People that install the demo are expected to be able to setup QGIS, install an a
   * Relations based on beforementioned tables will be defined
 * Installation instructions
 * Video tutorials
+
+## Further duties
+* Check QGEP plugin compatibility with QGIS 2.4
