@@ -24,12 +24,12 @@ see [Task List](wiki/Tasks)
 
 ## Project Members
 * Stefan Burckhardt ([SJiB] (http://www.sjib.ch), Zürich)
-* Konradin Fischer ([Fischer Ingenieure AG](http://www.fischering.ch/), Arbon)
+* Konradin Fischer _Project Manager_ ([Fischer Ingenieure AG](http://www.fischering.ch/), Arbon)
 * Horst Düster ([Sourcepole](http://www.sourcepole.ch), Zürich)
 * Urs Kaufmann ([Holinger](http://www.holinger.com/index.php?id=1458), Thun)
 * Andreas Neumann ([Stadt Uster](http://gis.uster.ch/))
-* Denis Rouzaud ([SIGE](http://www.sige.ch/), Vevey)
-* Matthias Kuhn
+* Denis Rouzaud _Project Manager_ ([SIGE](http://www.sige.ch/), Vevey)
+* Matthias Kuhn _Technical Advisor_ (Freelancer, Thun)
 
 ## Documents
 * [History logging](https://docs.google.com/document/d/141FUL4uqjmUo58EIgSGxEF5XoEKgW_rB3Wt7yMn-pqw/edit)
