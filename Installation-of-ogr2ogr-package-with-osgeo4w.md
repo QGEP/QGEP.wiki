@@ -11,5 +11,7 @@
 * Checking about dependencies: Choose to install dependencies and continue
 * Download starts and then installation will take place
 
+Open questions: is INTERLIS now allready supported or does it need additional installation?
+
 
   
