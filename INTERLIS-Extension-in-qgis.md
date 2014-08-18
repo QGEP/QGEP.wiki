@@ -5,6 +5,7 @@
 This installs the INTERLIS Extension to qgis that is based on the [INTERLIS Driver](http://www.gdal.org/drv_ili.html) for ogr2ogr but provides also a GUI to it.
 
 Menu Erweiterungen/Erweiterungen verwalten und installieren ...
+
 ![Extension "interlis" is now installed](http://www.dabase.ch/imgs/qgep/qgis_erweiterung_interlis_024_18082014_111208.jpg)
 Erweiterung **interlis **suchen bzw. wählen und dann auf installieren klicken.
 
