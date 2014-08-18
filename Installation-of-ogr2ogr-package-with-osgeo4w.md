@@ -1,6 +1,7 @@
 [ogr2ogr](http://www.gdal.org/ogr2ogr.html) is feature library that converts simple features data between file formats
 
 * Start osgeo4w (Start Menu or C:\OSGeo4W\OSGeo4W.bat)
+![osgeo4w starten](http://www.dabase.ch/imgs/qgep/osgeo4wsetup_001_16082014_214907)
 * Choose Advanced installation (Fortgeschrittene Installation)
 * Install from Internet (aus dem Internet installieren)
 * Installation directory - definie root (C:\OSGeo4W)
