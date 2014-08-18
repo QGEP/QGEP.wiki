@@ -4,22 +4,24 @@
 ### Installation of the INTERLIS Extension in qgis:
 This installs the INTERLIS Extension to qgis that is based on the [INTERLIS Driver](http://www.gdal.org/drv_ili.html) for ogr2ogr but provides also a GUI to it.
 
-Menu Erweiterungen/Erweiterungen verwalten und installieren ...
+* Menu Erweiterungen/Erweiterungen verwalten und installieren ...
 
 ![Extension "interlis" is now installed](http://www.dabase.ch/imgs/qgep/qgis_erweiterung_interlis_024_18082014_111208.jpg)
-Erweiterung **interlis **suchen bzw. wählen und dann auf installieren klicken.
+(Right click images and open in new tab to enlarge them)
+
+* Erweiterung **interlis **suchen bzw. wählen und dann auf installieren klicken.
 
 ![INTERLIS extension is installed and has own menu point and icon](http://www.dabase.ch/imgs/qgep/qgis_erweiterung_interlis_025_18082014_111259.jpg)
-Nach erfolgreicher Installation erscheint die Erweiterung im Menu als eigener Punkt.
+* Nach erfolgreicher Installation erscheint die Erweiterung im Menu als eigener Punkt.
 ![INTERLIS extension is installed and has own menu point and icon](http://www.dabase.ch/imgs/qgep/qgis_erweiterung_interlis_025_18082014_111259.jpg)
 
-Bei der Wahl öffnet sich das GUI für den Import von INTERLIS Daten.
+* Bei der Wahl öffnet sich das GUI für den Import von INTERLIS Daten.
 ![INTERLIS extension GUI](http://www.dabase.ch/imgs/qgep/qgis_erweiterung_interlis_027_18082014_112551.jpg)
 
-1. Wahl der Transferdatei.
-2. Modelllookup (wie funktioniert dieser?)
+1. Wahl der Transferdatei / Selection of transfer file (INTERLIS 1 or 2).
+2. Modelllookup (_wie funktioniert dieser?_)
 3. IlisMetaModell (kann mit dem Compiler erzeugt werden - Output Tab wählen, dort IlisMeta angeben (Endung *.imd)
-4. Speicherort wählen 
+4. Speicherort wählen (_what is correct for import of demo data?_)
 5. Allenfalls zusätzliche ogr Configuration laden (optional) - _TO DO Example?_
 6. Auf den Button "Import" klicken
 
