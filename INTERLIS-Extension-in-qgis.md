@@ -5,9 +5,12 @@
 This installs the INTERLIS Extension to qgis that is based on the [INTERLIS Driver](http://www.gdal.org/drv_ili.html) for ogr2ogr but provides also a GUI to it.
 
 Menu Erweiterungen/Erweiterungen verwalten und installieren ...
+![Extension "interlis" is now installed](http://www.dabase.ch/imgs/qgep/qgis_erweiterung_interlis_024_18082014_111208.jpg)
 Erweiterung **interlis **suchen bzw. wählen und dann auf installieren klicken.
 
+![INTERLIS extension is installed and has own menu point and icon](http://www.dabase.ch/imgs/qgep/qgis_erweiterung_interlis_025_18082014_111259.jpg)
 Nach erfolgreicher Installation erscheint die Erweiterung im Menu als eigener Punkt.
+![INTERLIS extension is installed and has own menu point and icon](http://www.dabase.ch/imgs/qgep/qgis_erweiterung_interlis_025_18082014_111259.jpg)
 
 Bei der Wahl öffnet sich das GUI für den Import von INTERLIS Daten.
 
@@ -21,5 +24,3 @@ Bei der Wahl öffnet sich das GUI für den Import von INTERLIS Daten.
 Die einzelnen Tabellen in der Transferdatei werden aufgelistet und können einzeln oder alle ausgewählt werden. Es erscheint jeweils eine Maske für zusätzliche Infos (Koordinatensystem etc.).
 
 Nach erfolgreichem Import erscheinen die neuen Daten im Layermenu.
-
-
