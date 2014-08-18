@@ -1,0 +1,13 @@
+* Start osgeo4w (Start Menu or C:\OSGeo4W\OSGeo4W.bat)
+* Choose Advanced installation (Fortgeschrittene Installation)
+* Install from Internet (aus dem Internet installieren)
+* Installation directory - definie root (C:\OSGeo4W)
+* Define Local package directory and Start menu group (OSGEO4W)
+* Internet connection (define proxy if necessary, else direct)
+* Choose downloadsite (Default http://download.osgeo.org)
+* Choose package: Search for _ogr2ogr_ and continue
+* Checking about dependencies: Choose to install dependencies and continue
+* Download starts and then installation will take place
+
+
+  
