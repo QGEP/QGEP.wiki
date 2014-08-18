@@ -13,12 +13,13 @@ Nach erfolgreicher Installation erscheint die Erweiterung im Menu als eigener Pu
 ![INTERLIS extension is installed and has own menu point and icon](http://www.dabase.ch/imgs/qgep/qgis_erweiterung_interlis_025_18082014_111259.jpg)
 
 Bei der Wahl öffnet sich das GUI für den Import von INTERLIS Daten.
+![INTERLIS extension GUI](http://www.dabase.ch/imgs/qgep/qgis_erweiterung_interlis_027_18082014_112551.jpg)
 
 1. Wahl der Transferdatei.
 2. Modelllookup (wie funktioniert dieser?)
 3. IlisMetaModell (kann mit dem Compiler erzeugt werden - Output Tab wählen, dort IlisMeta angeben (Endung *.imd)
 4. Speicherort wählen 
-5. Allenfalls zusätzliche ogr Configuration laden (optional)
+5. Allenfalls zusätzliche ogr Configuration laden (optional) - _TO DO Example?_
 6. Auf den Button "Import" klicken
 
 Die einzelnen Tabellen in der Transferdatei werden aufgelistet und können einzeln oder alle ausgewählt werden. Es erscheint jeweils eine Maske für zusätzliche Infos (Koordinatensystem etc.).
