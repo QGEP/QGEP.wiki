@@ -22,6 +22,7 @@ Bei der Wahl öffnet sich das GUI für den Import von INTERLIS Daten.
 5. Allenfalls zusätzliche ogr Configuration laden (optional) - _TO DO Example?_
 6. Auf den Button "Import" klicken
 
+![Selection of coordinate system](http://www.dabase.ch/imgs/qgep/qgis_erweiterung_interlis_028_18082014_113053.jpg)
 Die einzelnen Tabellen in der Transferdatei werden aufgelistet und können einzeln oder alle ausgewählt werden. Es erscheint jeweils eine Maske für zusätzliche Infos (Koordinatensystem etc.).
 
 Nach erfolgreichem Import erscheinen die neuen Daten im Layermenu.
