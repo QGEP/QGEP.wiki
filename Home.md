@@ -4,7 +4,7 @@
 http://qgis.vitu.ch/plugins/plugins.xml
 
 ## Meetings
-* Coming: *Monday, January 19, 2015, 09:15, Holinger Thun*
+* Coming: **Monday, January 19, 2015, 09:15, Holinger Thun**
 * Monday, December 1, 2014, 09:15, Holinger
 * [Wednesday, October 15, 2014] (wiki/Meeting-2014-10-15) 09:15, Holinger
 * Thursday, August 21, 2014, 09:15, Sourcepole 
