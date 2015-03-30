@@ -4,7 +4,10 @@
 http://qgis.vitu.ch/plugins/plugins.xml
 
 ## Meetings
-* Coming: **Tuesday, February 10, 2015, 08:45, Holinger Thun**
+* Coming: **Monday, Jun 8, 2015, Zürich**
+* Coming: **Monday, May 4, 2015**
+* Wednesday, March 25, 2015, Solothurn
+* Tuesday, February 10, 2015, 08:45, Holinger Thun
 * Monday, January 19, 2015, 09:15, Holinger Thun
 * Monday, December 1, 2014, 09:15, Holinger
 * [Wednesday, October 15, 2014] (wiki/Meeting-2014-10-15) 09:15, Holinger
@@ -30,11 +33,11 @@ see [Task List](wiki/Tasks)
 ## Project Members
 * Stefan Burckhardt ([SJiB] (http://www.sjib.ch), Zürich)
 * Konradin Fischer _Project Manager_ ([Fischer Ingenieure AG](http://www.fischering.ch/), Arbon)
-* Horst Düster ([Sourcepole](http://www.sourcepole.ch), Zürich)
 * Urs Kaufmann ([Holinger](http://www.holinger.com/index.php?id=1458), Thun)
 * Andreas Neumann ([Stadt Uster](http://gis.uster.ch/))
 * Denis Rouzaud _Project Manager_ ([SIGE](http://www.sige.ch/), Vevey)
-* Matthias Kuhn _Technical Advisor_ (Freelancer, Thun)
+* Matthias Kuhn _Technical Advisor_ ([OPENGIS.ch](http://www.opengis.ch/), Thun)
+* Horst Düster ([Sourcepole](http://www.sourcepole.ch), Zürich)
 
 ## Documents
 * [History logging](https://docs.google.com/document/d/141FUL4uqjmUo58EIgSGxEF5XoEKgW_rB3Wt7yMn-pqw/edit)
