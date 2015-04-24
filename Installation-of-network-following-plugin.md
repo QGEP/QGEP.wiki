@@ -12,9 +12,11 @@ Repository address: http://qgis.vitu.ch/plugins/plugins.xml
 Then you can check for QGEP and install the network following plugin
 
 ![](http://www.sjib.ch/notpublic/github/workshop_andreas_qgep_repos4.jpg)
+
+Click to install:
 ![](http://www.sjib.ch/notpublic/github/workshop_andreas_qgep_repos5.jpg)
 
-If you get an error, then the [Network X Extension] (https://github.com/qgep/QGEP/wiki/Installation-of-NetworkX-extension) is missing
+If you get an error, then the [Network X Extension] (https://github.com/qgep/QGEP/wiki/Installation-of-NetworkX-extension) is missing:
 ![](http://www.sjib.ch/notpublic/github/workshop_andreas_qgep_repos6.jpg)
 
 
