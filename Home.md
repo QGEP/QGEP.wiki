@@ -3,9 +3,10 @@
 ## Repository
 http://qgis.vitu.ch/plugins/plugins.xml
 
+## QGIS Current version 2.8, PostgresSQL 
 ## Meetings
-* Coming: **Monday, Jun 8, 2015, Zürich**
-* Coming: **Monday, May 4, 2015**
+* Coming: New date needed - change from **Monday, Jun 8, 2015, Zürich**, (Josefstrasse)
+* Coming: [**Monday, May 4, 2015**] (wiki/Meeting-2015-05-04), 13:30, Zurich (Josefstrasse)
 * Wednesday, March 25, 2015, Solothurn
 * Tuesday, February 10, 2015, 08:45, Holinger Thun
 * Monday, January 19, 2015, 09:15, Holinger Thun
