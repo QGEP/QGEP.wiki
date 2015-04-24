@@ -3,7 +3,9 @@
 ## Repository
 http://qgis.vitu.ch/plugins/plugins.xml
 
-## QGIS Current version 2.8, PostgresSQL 
+## QGIS 
+* [Current version 2.8](http://www.qgis.org/en/site/forusers/download.html), PostgresSQL 9.3.6
+
 ## Meetings
 * Coming: New date needed - change from **Monday, Jun 8, 2015, Zürich**, (Josefstrasse)
 * Coming: [**Monday, May 4, 2015**] (wiki/Meeting-2015-05-04), 13:30, Zurich (Josefstrasse)
