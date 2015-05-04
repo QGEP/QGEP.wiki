@@ -1,4 +1,4 @@
-* Installatin of QGIS
+* Installation of QGIS
 * Installation of Postgres
 * [Installation of NetworkX extension] (https://github.com/qgep/QGEP/wiki/Installation-of-NetworkX-extension)
 * [Installation of QGEP Network following plugin] (https://github.com/qgep/QGEP/wiki/Installation-of-network-following-plugin)
