@@ -22,4 +22,5 @@ People that install the demo are expected to be able to setup QGIS, install an a
 * Video tutorials
 
 ## Further duties
-* Check QGEP plugin compatibility with QGIS 2.4
+* develop symbology for catchments (OS and AN)
+* Testing and feedback of testing (OS)
