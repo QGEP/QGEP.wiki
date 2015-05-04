@@ -7,15 +7,16 @@ People that install the demo are expected to be able to setup QGIS, install an a
 
 ## Contents
 * PostgreSQL/PostGIS database populated with demo data (Arbon)
-  * Available as docker instance (qgep/demo01) for easy setup
   * Available as sql dump for environments with existing database
+  * Available as docker instance (qgep/demo01) for easy setup (under development)
 * Project file
-  * Based on current `abwasser_werkplan.qgs` with symbology
+  * with symbology (reach, manhole, cover, waste water structure, to develop catchment areas)
   * Forms will be designed (.ui files) based on gepview forms
     * Reach
     * Manhole
     * Cover
     * Wastewater Structure
+    * Catchment areas
   * Relations based on beforementioned tables will be defined
 * Installation instructions
 * Video tutorials
