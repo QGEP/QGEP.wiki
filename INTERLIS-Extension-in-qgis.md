@@ -1,6 +1,15 @@
 ### Preparation:
 [Installation of ogr2ogr with osgeo4W](https://github.com/qgep/QGEP/wiki/Installation-of-ogr2ogr-package-with-osgeo4w)
 
+## Dokumentation:
+[INTERLIS 2 in QGIS, Pirmin Kalberer] (http://geo-ing.ch/cmsfiles/geoing_interlis2_04-06-2015_4_kalberer_sourcpole.pdf)
+
+[Kreisbögen in QGIS und OGR, QGIS Interlis Plugin, Primin Kalberer] (http://www.qgis.ch/de/ressourcen/anwendertreffen/2015/curved-geometries-interlis-with-ogr-and-qgis)
+
+[Eigene GIS-Fachapplikationen mit QGIS 2 erstellen] (http://giswiki.hsr.ch/Eigene_GIS-Fachapplikationen_mit_QGIS_2_erstellen)
+
+[QGIS Python Plugins Repository - INTERLIS] (https://plugins.qgis.org/plugins/interlis/)
+
 ### Installation of the INTERLIS Extension in qgis:
 This installs the INTERLIS Extension to qgis that is based on the [INTERLIS Driver](http://www.gdal.org/drv_ili.html) for ogr2ogr but provides also a GUI to it.
 
