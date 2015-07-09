@@ -1,1 +1,1 @@
-MK searches options how to document
+[Options for documentation](https://github.com/QGEP/QGEP/issues/98#)
