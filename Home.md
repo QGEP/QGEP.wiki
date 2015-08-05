@@ -5,7 +5,7 @@ QGEP project is a project of the [Swiss QGIS User Group] (http://www.qgis.ch/en/
 http://qgis.vitu.ch/plugins/plugins.xml
 
 ## QGIS 
-* [Current version 2.8](http://www.qgis.org/en/site/forusers/download.html), PostgresSQL 9.3.6
+* [Current version 2.10](http://www.qgis.org/en/site/forusers/download.html), PostgresSQL 9.3.6
 
 ## Meetings
 * Coming: **[Monday, Aug 10. 2015] (wiki/Meeting-2015-08-10), 09:15, Zürich**, (Josefstrasse)
