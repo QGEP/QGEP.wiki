@@ -6,7 +6,7 @@
 
 [Kreisbögen in QGIS und OGR, QGIS Interlis Plugin, Primin Kalberer] (http://www.qgis.ch/de/ressourcen/anwendertreffen/2015/curved-geometries-interlis-with-ogr-and-qgis) QGIS Anwendertreffen 2015
 
-[Eigene GIS-Fachapplikationen mit QGIS 2 erstellen] (http://giswiki.hsr.ch/Eigene_GIS-Fachapplikationen_mit_QGIS_2_erstellen)
+[Eigene GIS-Fachapplikationen mit QGIS 2 erstellen] (http://giswiki.hsr.ch/Eigene_GIS-Fachapplikationen_mit_QGIS_2_erstellen) HSR Wiki
 
 [QGIS Python Plugins Repository - INTERLIS] (https://plugins.qgis.org/plugins/interlis/)
 
