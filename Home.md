@@ -55,5 +55,5 @@ see [Task List](wiki/Tasks)
 * [Nutzung von Opensource GIS für Fachschale Abwasser/GEP: Stefan Burckhardt, Konradin Fischer, Andreas Neumann, Aqua Urbanica 2013, eawag, Dübendorf/Zürich, 30.9 - 1.10.2013] (http://portal.tugraz.at/portal/page/portal/TU_Graz/Einrichtungen/Institute/Homepages/i2150/veranst/aqua_urbanica/programm)
 * [Das QGEP Abwasser Projekt: Andreas Neumann, Matthias Kuhn, FOSSGIS 2013, Rapperswil, 12.-14.6.2013] (http://portal.tugraz.at/portal/page/portal/Files/au/2013/downloads/S05_01_Burckhardt_Plattform.zip)
 * [QGIS-Formulare, Aktionen und DB-Relationen: Andreas Neumann, Matthias Kuhn, FOSSGIS 2013, Rapperswil 12.-14.6.2013] (http://www.fossgis.de/konferenz/2013/programm/events/615.de.html)
-* [Das QuantumGIS (QGIS) Projekt: Andreas Neumann, GeoForum 2013 Basel Land in Sissach] (http://www.geo.bl.ch/fileadmin/user_upload/geoForum/2013_05/4_GeoForum_QGIS.pdf)
 * [QGIS 2.0 "Dufour" - all the cool new stuff] (http://gis.uster.ch/dokumentation/publikationen/qgis-2-0-dufour-all-the-cool-new-stuff) and [QGIS Server and Web Client] (http://gis.uster.ch/dokumentation/publikationen/qgis-server-and-web-client-foss4g-2013-slides), FOSS4G2013
+* [Das QuantumGIS (QGIS) Projekt: Andreas Neumann, GeoForum 2013 Basel Land in Sissach] (http://www.geo.bl.ch/fileadmin/user_upload/geoForum/2013_05/4_GeoForum_QGIS.pdf)
