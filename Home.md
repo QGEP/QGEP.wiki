@@ -8,7 +8,8 @@ http://qgis.vitu.ch/plugins/plugins.xml
 * [Current version 2.14](http://www.qgis.org/en/site/forusers/download.html), [PostgresSQL](http://www.postgresql.org/) 9.5.1
 
 ## Meetings
-* Coming: ** [Wednesday, April 13th, 2016] (wiki/Meeting-2016-04-13),  09:15, Zürich**, (Josefstrasse)
+* Coming: ** [Wednesday, June 15th, 2016] (wiki/Meeting-2016-06-15),  time open early afternono, Bern**, (University)
+* [Wednesday, April 13th, 2016] (wiki/Meeting-2016-04-13),  09:15, Zürich**, (Josefstrasse)
 * [Monday, February 1st, 2016] (wiki/Meeting-2016-02-01),  09:15, Zürich**, (Josefstrasse)
 * [Monday,  November 23th, 2015]  (wiki/Meeting-2015-11-23), 09:15, Zürich, (Josefstrasse)
 * [Monday, October 19th 2015] (wiki/Meeting-2015-10-19), 09:15, Zürich, (Josefstrasse)
