@@ -1,9 +1,6 @@
 # QGEP Project
 QGEP project is a project of the [Swiss QGIS User Group] (http://www.qgis.ch/en/projects/qgep-waste-water-module/current-development)
 
-## Repository
-http://qgis.vitu.ch/plugins/plugins.xml
-
 ## QGIS 
 * [Current version 2.14](http://www.qgis.org/en/site/forusers/download.html), [PostgresSQL](http://www.postgresql.org/) 9.5.1
 
