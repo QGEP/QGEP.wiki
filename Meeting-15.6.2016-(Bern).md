@@ -1,3 +1,11 @@
+Participants
+============
+
+Koni Fischer, Denis Rouzaud, Valentine Arrieta, Max Loriol, Roger Maurer, Maxime Trolliet, Matthias Kuhn
+
+Status update
+=============
+
  * Migration at Geoconseils advanced well, almost everything migrated, first tests started, beginning of July: dual use of the existing solution next to QGEP
 
 Important features
