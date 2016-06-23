@@ -14,7 +14,7 @@ Important features
  * Linking existing reaches to existing wastewater networkelement
  * A new form to select maintenance events to visualize on the map canvas
    * D.R., K.F., M.K. internal discussion
- * Pictures for wastewater structures
+ * [Pictures for wastewater structures] (https://github.com/QGEP/QGEP/issues/199)
    * Datamodel side, do we need a new table linked to wastewater structure or do we attach it to a maintenance event? If it's the second one, how do we choose the "favorite" picture(s) which are shown on the wastewater structure's form?
    * Implementation with relations and external resource widget
 
