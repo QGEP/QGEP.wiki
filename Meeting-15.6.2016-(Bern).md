@@ -1,5 +1,3 @@
-# Meeting 15.6.2016 
-
 Time: 13:45 to 15:00
 Place:  Bern, University
 Participants: Koni Fischer, Denis Rouzaud, Valentine Arrieta, Max Loriol, Roger Maurer, Maxime Trolliet, Matthias Kuhn
