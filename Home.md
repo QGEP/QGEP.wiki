@@ -2,8 +2,7 @@
 QGEP project is a project of the [Swiss QGIS User Group] (http://www.qgis.ch/en/projects/qgep-waste-water-module/current-development)
 
 ## QGIS 
-* [Current version 2.14](http://www.qgis.org/en/site/forusers/download.html), [PostgresSQL](http://www.postgresql.org/) 9.5.1
-
+* [Required software versions, check the documentation](http://qgep.github.io/docs/installation-guide/index.html)
 ## Meetings
 * Coming: ** [Tuesday, August 30th, 2016] (wiki/Meeting-2016-08-30),  Thun**
 * [Wednesday, June 15th, 2016] (https://github.com/QGEP/QGEP/wiki/Meeting-15.6.2016-(Bern)), 13:45, Bern
