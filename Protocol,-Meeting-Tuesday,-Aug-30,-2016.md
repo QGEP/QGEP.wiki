@@ -1,6 +1,6 @@
 Place: Thun
 
-Present: DR, KF, SB, RM, UK, ML, MK, MT
+Present: DR, KF, SB, RM, UK, ML, MK, MT, VA
 
 
 Events
@@ -65,3 +65,18 @@ Prof. Maurer contacted KF for a KTI project, SB and KF met them. Interest for a 
  6. Web application
  7. Documentation and dissemination
 
+It would be interesting for us in terms of science contacts, educational contacts, resources and public relations.
+
+**Status:**
+
+Preparation of application. We need case studies.
+
+Meeting Pully
+=============
+
+* DR, KF and MK will go. SB is abroad.
+
+Next meeting
+============
+
+* 24.10.2016, 9.30 in Colombier/Géoconseils SA
