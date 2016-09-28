@@ -5,7 +5,8 @@ QGEP project is a project of the [Swiss QGIS User Group] (http://www.qgis.ch/en/
 * [Required software versions, check the documentation](http://qgep.github.io/docs/installation-guide/index.html)
 
 ## Meetings
-* Coming: ** [Tuesday, August 30th, 2016] (wiki/Meeting-2016-08-30),  Thun**
+* Coming: ** [Monday, October 24th, 2016] (wiki/Meeting-2016-10-24),  Colombier**
+* [Tuesday, August 30th, 2016] (wiki/Meeting-2016-08-30),  Thun
 * [Wednesday, June 15th, 2016] (https://github.com/QGEP/QGEP/wiki/Meeting-15.6.2016-(Bern)), 13:45, Bern
 * [Wednesday, April 13th, 2016] (wiki/Meeting-2016-04-13),  09:15, Zürich**, (Josefstrasse)
 * [Monday, February 1st, 2016] (wiki/Meeting-2016-02-01),  09:15, Zürich**, (Josefstrasse)
