@@ -41,10 +41,10 @@ QGEP project is a project of the [Swiss QGIS User Group] (http://www.qgis.ch/en/
 see [Task List](wiki/Tasks)
 
 ## Project Members
-* Valerie Arietta ([geoconseils S.A.]) (http://www.geoconseils.ch), Colombier)
+* Valerie Arietta ([geoconseils S.A.](http://www.geoconseils.ch)), Colombier)
 * Stefan Burckhardt _Project Coordinator_ ([SJiB] (http://www.sjib.ch), Zürich)
 * Konradin Fischer _Project Manager_ ([Fischer Ingenieure AG](http://www.fischering.ch/), Arbon)
-* Max Loriol ([geoconseils S.A.]) (http://www.geoconseils.ch), Colombier)
+* Max Loriol ([geoconseils S.A.](http://www.geoconseils.ch)), Colombier)
 * Urs Kaufmann ([Holinger](http://www.holinger.com/index.php?id=1458), Thun)
 * Matthias Kuhn _Technical Advisor_ ([OPENGIS.ch](http://www.opengis.ch/), Thun)
 * Roger Maurer ([Morges] (http://www.morges.ch))
@@ -61,6 +61,7 @@ see [Task List](wiki/Tasks)
 * [Nested forms](https://docs.google.com/document/d/1ThnQu3liL-07MGrTFgX7_9PuCS8pTmIH7ZqiHpWND2s/edit)
 
 ## Papers and Presentations:
+* Geosummit 2016, [Opensource Fachschale Abwasser und Generelle Entwässerungsplanung - Ein Projekt der QGIS Anwendergruppe Schweiz], Poster presentation
 * [Project QGEP a QGIS/Postgis based waste-water management application: Stefan Burckhardt / Andreas Neumann] (http://www.qgis.ch/de/ressourcen/anwendertreffen/2015/qgep-waste-water-project), [QGIS User meeting 2015, Berne] (http://www.qgis.ch/en/news/slides-of-the-swiss-qgis-user-meeting-2015)
 * [Nutzung von Opensource GIS für Fachschale Abwasser/GEP: Stefan Burckhardt, Konradin Fischer, Andreas Neumann, Aqua Urbanica 2013, eawag, Dübendorf/Zürich, 30.9 - 1.10.2013] (http://portal.tugraz.at/portal/page/portal/TU_Graz/Einrichtungen/Institute/Homepages/i2150/veranst/aqua_urbanica/programm)
 * [Das QGEP Abwasser Projekt: Andreas Neumann, Matthias Kuhn, FOSSGIS 2013, Rapperswil, 12.-14.6.2013] (http://portal.tugraz.at/portal/page/portal/Files/au/2013/downloads/S05_01_Burckhardt_Plattform.zip)
