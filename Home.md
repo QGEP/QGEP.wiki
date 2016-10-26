@@ -44,7 +44,7 @@ see [Task List](wiki/Tasks)
 ## Project Members
 * Valerie Arietta ([geoconseils S.A.](http://www.geoconseils.ch)), Colombier)
 * Stefan Burckhardt _Project Coordinator_ ([SJiB] (http://www.sjib.ch), Zürich)
-* Konradin Fischer _Project Manager_ ([Fischer Ingenieure AG](http://www.fischering.ch/), Arbon)
+* Konradin Fischer ([Fischer Ingenieure AG](http://www.fischering.ch/), Arbon)
 * Max Loriol ([geoconseils S.A.](http://www.geoconseils.ch)), Colombier)
 * Urs Kaufmann ([Holinger](http://www.holinger.com/index.php?id=1458), Thun)
 * Matthias Kuhn _Technical Advisor_ ([OPENGIS.ch](http://www.opengis.ch/), Thun)
