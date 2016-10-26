@@ -5,11 +5,12 @@ QGEP project is a project of the [Swiss QGIS User Group] (http://www.qgis.ch/en/
 * [Required software versions, check the documentation](http://qgep.github.io/docs/installation-guide/index.html)
 
 ## Meetings
-* Coming: ** [Monday, October 24th, 2016] (wiki/Meeting-2016-10-24), 9:30, Colombier**
+* Coming: ** [Monday, October 24th, 2016] (wiki/Meeting-2017-01-16), 9:30, Thun**
+* [Monday, October 24th, 2016] (wiki/Meeting-2016-10-24), 9:30, Colombier
 * [Tuesday, August 30th, 2016] (wiki/Meeting-2016-08-30), 10:00, Thun
 * [Wednesday, June 15th, 2016] (https://github.com/QGEP/QGEP/wiki/Meeting-15.6.2016-(Bern)), 13:45, Bern
-* [Wednesday, April 13th, 2016] (wiki/Meeting-2016-04-13),  09:15, Zürich**, (Josefstrasse)
-* [Monday, February 1st, 2016] (wiki/Meeting-2016-02-01),  09:15, Zürich**, (Josefstrasse)
+* [Wednesday, April 13th, 2016] (wiki/Meeting-2016-04-13),  09:15, Zürich, (Josefstrasse)
+* [Monday, February 1st, 2016] (wiki/Meeting-2016-02-01),  09:15, Zürich, (Josefstrasse)
 * [Monday,  November 23th, 2015]  (wiki/Meeting-2015-11-23), 09:15, Zürich, (Josefstrasse)
 * [Monday, October 19th 2015] (wiki/Meeting-2015-10-19), 09:15, Zürich, (Josefstrasse)
 * [Monday, Aug 10th 2015] (wiki/Meeting-2015-08-10), 09:15, Zürich, (Josefstrasse)
@@ -40,12 +41,18 @@ QGEP project is a project of the [Swiss QGIS User Group] (http://www.qgis.ch/en/
 see [Task List](wiki/Tasks)
 
 ## Project Members
-* Stefan Burckhardt ([SJiB] (http://www.sjib.ch), Zürich)
+* Valerie Arietta ([geoconseils S.A.]) (http://www.geoconseils.ch), Colombier)
+* Stefan Burckhardt _Project Coordinator_ ([SJiB] (http://www.sjib.ch), Zürich)
 * Konradin Fischer _Project Manager_ ([Fischer Ingenieure AG](http://www.fischering.ch/), Arbon)
+* Max Loriol ([geoconseils S.A.]) (http://www.geoconseils.ch), Colombier)
 * Urs Kaufmann ([Holinger](http://www.holinger.com/index.php?id=1458), Thun)
-* Andreas Neumann ([Stadt Uster](http://gis.uster.ch/))
-* Denis Rouzaud _Project Manager_ ([SIGE](http://www.sige.ch/), Vevey)
 * Matthias Kuhn _Technical Advisor_ ([OPENGIS.ch](http://www.opengis.ch/), Thun)
+* Roger Maurer ([Morges] (http://www.morges.ch))
+* Andreas Neumann ([Kanton Zug](http://www.zg.ch/gva))
+* Stéphane Perret ([Lausanne] (http://www.lausanne.ch))
+* Denis Rouzaud  ([SIGE](http://www.sige.ch/), Vevey)
+* Maxime Trolliet ([Prilly](http://www.prilly.ch/travaux/))
+
 * Horst Düster ([Sourcepole](http://www.sourcepole.ch), Zürich)
 
 ## Documents
