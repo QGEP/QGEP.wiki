@@ -54,7 +54,7 @@ see [Task List](wiki/Tasks)
 * Denis Rouzaud  ([SIGE](http://www.sige.ch/), Vevey)
 * Maxime Trolliet ([Prilly](http://www.prilly.ch/travaux/))
 
-* Horst Düster ([Sourcepole](http://www.sourcepole.ch), Zürich)
+* Horst Düster / Marco Hugentobler ([Sourcepole](http://www.sourcepole.ch), Zürich)
 
 ## Documents
 * [History logging](https://docs.google.com/document/d/141FUL4uqjmUo58EIgSGxEF5XoEKgW_rB3Wt7yMn-pqw/edit)
