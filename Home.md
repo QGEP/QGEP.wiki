@@ -6,16 +6,16 @@ QGEP project is a project of the [Swiss QGIS User Group] (http://www.qgis.ch/en/
 * For [demo project](https://github.com/QGEP/data) QGIS 2.18 is needed
 
 ## Meetings
-* Coming: ** [Monday, March 20th, 2017] (wiki/Meeting-2017-03-20), 9:10, Bern**
-* [Monday, January 16th, 2017] (wiki/Meeting-2017-01-16), 9:30, Thun
-* [Monday, October 24th, 2016] (wiki/Meeting-2016-10-24), 9:30, Colombier
-* [Tuesday, August 30th, 2016] (wiki/Meeting-2016-08-30), 10:00, Thun
-* [Wednesday, June 15th, 2016] (https://github.com/QGEP/QGEP/wiki/Meeting-15.6.2016-(Bern)), 13:45, Bern
-* [Wednesday, April 13th, 2016] (wiki/Meeting-2016-04-13),  09:15, Zürich, (Josefstrasse)
-* [Monday, February 1st, 2016] (wiki/Meeting-2016-02-01),  09:15, Zürich, (Josefstrasse)
-* [Monday,  November 23th, 2015]  (wiki/Meeting-2015-11-23), 09:15, Zürich, (Josefstrasse)
-* [Monday, October 19th 2015] (wiki/Meeting-2015-10-19), 09:15, Zürich, (Josefstrasse)
-* [Monday, Aug 10th 2015] (wiki/Meeting-2015-08-10), 09:15, Zürich, (Josefstrasse)
+* Coming: ** [Monday, March 20th, 2017](wiki/Meeting-2017-03-20), 9:10, Bern**
+* [Monday, January 16th, 2017](wiki/Meeting-2017-01-16), 9:30, Thun
+* [Monday, October 24th, 2016](wiki/Meeting-2016-10-24), 9:30, Colombier
+* [Tuesday, August 30th, 2016](wiki/Meeting-2016-08-30), 10:00, Thun
+* [Wednesday, June 15th, 2016](https://github.com/QGEP/QGEP/wiki/Meeting-15.6.2016-(Bern)), 13:45, Bern
+* [Wednesday, April 13th, 2016](wiki/Meeting-2016-04-13),  09:15, Zürich, (Josefstrasse)
+* [Monday, February 1st, 2016](wiki/Meeting-2016-02-01),  09:15, Zürich, (Josefstrasse)
+* [Monday,  November 23th, 2015](wiki/Meeting-2015-11-23), 09:15, Zürich, (Josefstrasse)
+* [Monday, October 19th 2015](wiki/Meeting-2015-10-19), 09:15, Zürich, (Josefstrasse)
+* [Monday, Aug 10th 2015](wiki/Meeting-2015-08-10), 09:15, Zürich, (Josefstrasse)
 * [Monday, Jun 1st 2015] (wiki/Meeting-2015-06-01), 09:15, Zürich, (Josefstrasse)
 * [Monday, May 4th, 2015] (wiki/Meeting-2015-05-04), 13:30, Zurich (Josefstrasse)
 * Wednesday, March 25, 2015, Solothurn
