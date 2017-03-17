@@ -16,20 +16,20 @@ QGEP project is a project of the [Swiss QGIS User Group] (http://www.qgis.ch/en/
 * [Monday,  November 23th, 2015](wiki/Meeting-2015-11-23), 09:15, Zürich, (Josefstrasse)
 * [Monday, October 19th 2015](wiki/Meeting-2015-10-19), 09:15, Zürich, (Josefstrasse)
 * [Monday, Aug 10th 2015](wiki/Meeting-2015-08-10), 09:15, Zürich, (Josefstrasse)
-* [Monday, Jun 1st 2015] (wiki/Meeting-2015-06-01), 09:15, Zürich, (Josefstrasse)
-* [Monday, May 4th, 2015] (wiki/Meeting-2015-05-04), 13:30, Zurich (Josefstrasse)
+* [Monday, Jun 1st 2015](wiki/Meeting-2015-06-01), 09:15, Zürich, (Josefstrasse)
+* [Monday, May 4th, 2015](wiki/Meeting-2015-05-04), 13:30, Zurich (Josefstrasse)
 * Wednesday, March 25, 2015, Solothurn
 * Tuesday, February 10, 2015, 08:45, Holinger Thun
 * Monday, January 19, 2015, 09:15, Holinger Thun
 * Monday, December 1, 2014, 09:15, Holinger
-* [Wednesday, October 15, 2014] (wiki/Meeting-2014-10-15) 09:15, Holinger
+* [Wednesday, October 15, 2014](wiki/Meeting-2014-10-15) 09:15, Holinger
 * Thursday, August 21, 2014, 09:15, Sourcepole 
 * Thursday, July 17, 2014 09:15, Sourcepole
-* [Monday, June 02, 2014] (wiki/Meeting-2014-06-02) 09:15, Sourcepole
-* [Tuesday, April 15, 2014] (wiki/Meeting-2014-04-15) 09:15, Sourcepole
-* [Tuesday, March 11, 2014] (wiki/Meeting-2014-03-11) 09:15, Sourcepole
-* [Tuesday, January 21, 2014] (wiki/Meeting-2014-01-21) 09:15, Sourcepole
-* [Tuesday, October 15, 2013] (wiki/Meeting-2013-10-15) 09:15, Sourcepole
+* [Monday, June 02, 2014](wiki/Meeting-2014-06-02) 09:15, Sourcepole
+* [Tuesday, April 15, 2014](wiki/Meeting-2014-04-15) 09:15, Sourcepole
+* [Tuesday, March 11, 2014](wiki/Meeting-2014-03-11) 09:15, Sourcepole
+* [Tuesday, January 21, 2014](wiki/Meeting-2014-01-21) 09:15, Sourcepole
+* [Tuesday, October 15, 2013](wiki/Meeting-2013-10-15) 09:15, Sourcepole
 * [Thursday, April 4, 2013](wiki/Meeting-2013-04-04), Zürich, 9:15 - 13:15, [Sourcepole] (http://www.sourcepole.ch/firma) 
 * [Thursday, March 7, 2013](wiki/Meeting-2013-03-07), Zürich, 9:15 - 12:00, [Sourcepole]  (http://www.sourcepole.ch/firma) / [Google Maps](http://maps.google.ch/maps?q=Weberstrasse+5+CH-8004+Z%C3%BCrich&hl=de&ie=UTF8&sll=46.813187,8.22421&sspn=2.665451,5.817261&hnear=Weberstrasse+5,+Kreis+4,+8004+Z%C3%BCrich&t=m&z=16)
 * [Thursday, January 24, 2013](wiki/Meeting-2013-01-24), Zürich, 12:45 - 16:00
