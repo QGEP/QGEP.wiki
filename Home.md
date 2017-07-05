@@ -45,14 +45,14 @@ see [Task List](wiki/Tasks)
 
 ## Project Members
 * Valerie Arietta ([geoconseils S.A.](http://www.geoconseils.ch)), Colombier)
-* Stefan Burckhardt _Project Coordinator_ ([SJiB] (http://www.sjib.ch), Zürich)
+* Stefan Burckhardt _Project Coordinator_ ([SJiB](http://www.sjib.ch), Zürich)
 * Konradin Fischer ([Fischer Ingenieure AG](http://www.fischering.ch/), Arbon)
 * Max Loriol ([geoconseils S.A.](http://www.geoconseils.ch)), Colombier)
 * Urs Kaufmann ([Holinger](http://www.holinger.com/index.php?id=1458), Thun)
 * Matthias Kuhn _Technical Advisor_ ([OPENGIS.ch](http://www.opengis.ch/), Thun)
-* Roger Maurer ([Morges] (http://www.morges.ch))
+* Roger Maurer ([Morges](http://www.morges.ch))
 * Andreas Neumann ([Kanton Zug](http://www.zg.ch/gva))
-* Stéphane Perret ([Lausanne] (http://www.lausanne.ch))
+* Stéphane Perret ([Lausanne](http://www.lausanne.ch))
 * Denis Rouzaud  ([SIGE](http://www.sige.ch/), Vevey)
 * Maxime Trolliet ([Prilly](http://www.prilly.ch/travaux/))
 
