@@ -6,7 +6,7 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 * For [demo project](https://github.com/QGEP/data) QGIS 2.18 is needed
 
 ## Meetings
-* Coming: ** [Monday, November 20th, 2017] (wiki/Meeting-2017-11-20), 9:10, Bern **
+* Coming: ** [Monday, November 20th, 2017](wiki/Meeting-2017-11-20), 9:10, Bern **
 * [Monday, Sept 11th, 2017](wiki/Meeting-2017-09-11), 9:10, Bern**
 * [Wednesday, July 5th, 2017](wiki/Meeting-2017-07-05), 9:10, Bern
 * [Monday, March 20th, 2017](wiki/Meeting-2017-03-20), 9:10, Bern
