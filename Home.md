@@ -7,7 +7,7 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 
 ## Meetings
 * Coming: ** [Monday, March 26th, 2018](wiki/Meeting-2018-03-26), 9:15, Fribourg **
-* Codesprint: Wednesday December 13th, 2017, 9:15 - 17:00, Bern
+* Codesprint: Wednesday December 13th, 2017, 9:00 - 17:00, Bern
 * [Monday, November 20th, 2017](wiki/Meeting-2017-11-20), 9:10, Bern
 * [Monday, Sept 11th, 2017](wiki/Meeting-2017-09-11), 9:10, Bern
 * [Wednesday, July 5th, 2017](wiki/Meeting-2017-07-05), 9:10, Bern
