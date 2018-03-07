@@ -57,7 +57,7 @@ see [Task List](wiki/Tasks)
 * Roger Maurer ([Morges](http://www.morges.ch))
 * Andreas Neumann ([Kanton Zug](http://www.zg.ch/gva))
 * Stéphane Perret ([Lausanne](http://www.lausanne.ch))
-* Denis Rouzaud  ([SIGE](http://www.sige.ch/), Vevey)
+* Kevin André ([SIGE](http://www.sige.ch/), Vevey)
 * Maxime Trolliet ([Prilly](http://www.prilly.ch/travaux/))
 
 * Horst Düster / Marco Hugentobler ([Sourcepole](http://www.sourcepole.ch), Zürich)
