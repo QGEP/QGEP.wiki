@@ -3,12 +3,13 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 
 ## QGIS 
 * [Required software versions, check the documentation](http://qgep.github.io/docs/installation-guide/index.html)
-* For [demo project](https://github.com/QGEP/data) QGIS 2.18 is needed. Do not go beyond 2.18.14 - plugin ist not stable with later version right now.
-* [Plugin-development for QGIS 3](https://github.com/QGEP/qgepplugin/releases) is progressing quickly. Please contact us if you want to test it.
+* For [demo project](https://github.com/QGEP/data): Use QGIS 3.2.2 or later. 
+* With QGIS2 2.18 is needed. Do not go beyond 2.18.14 - plugin ist not stable with later versions and will not be further developed. If you still want to invest in QGIS 2 version please contact us.
+* [Plugin-development for QGIS 3](https://github.com/QGEP/qgepplugin/releases) is ready and you can start to use it.
 
 ## Meetings
 * Coming: ** [Wednesday, October 24th, 2018](wiki/Meeting-2018-10-24), 13:30, Zürich**
-* Coming Technical meeting / Code sprint: ** [Wednesday, August 15th, 2018](wiki/Meeting-2018-08-15), 9:15, Bern**
+* Technical meeting / Code sprint: [Wednesday, August 15th, 2018](wiki/Meeting-2018-08-15), 9:15, Bern
 * [Wednesday, May 30th, 2018](wiki/Meeting-2018-05-30), 9:15, Bern
 * [Monday, March 26th, 2018](wiki/Meeting-2018-03-26), 9:15, Fribourg
 * Codesprint: Wednesday December 13th, 2017, 9:00 - 17:00, Bern
