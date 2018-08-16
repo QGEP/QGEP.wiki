@@ -1,5 +1,5 @@
 # QGEP Project
-QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/projects/qgep-waste-water-module/current-development). Updates on [Twitter @QGISCH](https://twitter.com/QGISCH)
+QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/projects/qgep-waste-water-module/current-development). Updates on our new [Twitter @qgep_group](https://twitter.com/qgep_group) or [Twitter @QGISCH](https://twitter.com/QGISCH)
 
 ## QGIS 
 * [Required software versions, check the documentation](http://qgep.github.io/docs/installation-guide/index.html)
