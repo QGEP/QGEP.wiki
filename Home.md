@@ -4,7 +4,7 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 ## QGIS 
 * [Required software versions, check the documentation](http://qgep.github.io/docs/installation-guide/index.html)
 * For [demo project](https://github.com/QGEP/data): Use QGIS 3.2.2 or later. 
-* With QGIS2 2.18 is needed. Do not go beyond 2.18.14 - plugin ist not stable with later versions and will not be further developed. If you still want to invest in QGIS 2 version please contact us.
+* With QGIS2 Version 2.18 is needed. Do not go beyond 2.18.14 - plugin ist not stable with later versions and will not be further developed. If you still want to invest in QGIS 2 version please contact us.
 * [Plugin-development for QGIS 3](https://github.com/QGEP/qgepplugin/releases) is ready and you can start to use it.
 
 ## Meetings
