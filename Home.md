@@ -64,7 +64,7 @@ see [Task List](wiki/Tasks)
 * Roger Maurer ([Morges](http://www.morges.ch))
 * Andreas Neumann (_Cashier and QGIS Board_ [Kanton Zug](http://www.zg.ch/gva))
 * Timothee Produit ([Alpnetsystem SA (IG-group)](http://www.ig-group.ch)), Sion)
-* Denis Rouzaud (_Developer and Programmer_[OpenGIS](http://www.opengis.ch/))
+* Denis Rouzaud (_Developer and Programmer_ [OpenGIS](http://www.opengis.ch/))
 * Maxime Trolliet ([Prilly](http://www.prilly.ch/travaux/))
 * Dominique Zürcher ([Lausanne](http://www.lausanne.ch))
 
