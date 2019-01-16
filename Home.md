@@ -8,8 +8,9 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 * [Plugin-development for QGIS 3](https://github.com/QGEP/qgepplugin/releases) is ready and you can start to use it.
 
 ## Meetings
-* Coming: **Code sprint [March 2019], open**
-* Coming: **Technical meeting [Wednesday January 16th, 2019](wiki/Meeting-2019-01-16), 9:15, Bern**
+* Coming: Technical meeting May / June 2018 - to do Doodle
+* Coming: **Code sprint [March 2019], open** - to do Doodle
+* Technical meeting [Wednesday January 16th, 2019](wiki/Meeting-2019-01-16), 9:15, Bern**
 * Technical meeting [Wednesday, October 24th, 2018](wiki/Meeting-2018-10-24), 13:30, Zürich*
 * Technical meeting / Code sprint: [Wednesday, August 15th, 2018](wiki/Meeting-2018-08-15), 9:15, Bern
 * [Wednesday, May 30th, 2018](wiki/Meeting-2018-05-30), 9:15, Bern
