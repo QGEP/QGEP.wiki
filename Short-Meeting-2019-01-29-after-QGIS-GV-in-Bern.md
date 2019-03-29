@@ -5,14 +5,14 @@ _Present_: Matthias Kuhn (OpenGIS) (MK), Urs Kaufmann (Holinger Thun) (UK), Dani
 
 ###  Discussion of [Priority Candidates](https://github.com/QGEP/QGEP/labels/Priority%202019%20Candidate)  
 Proposals, new labels etc. see directly in each issue  
-Discussed:  [issue xxx; MK estimation [d]; short description]  
-Bugfixes by MK (Backlock):
-1. [issue 392](https://github.com/QGEP/QGEP/issues/392); 2;
-1. [issue 454](https://github.com/QGEP/QGEP/issues/454); ;
-1. [issue 466](https://github.com/QGEP/QGEP/issues/466);; instead of 143
-1. [issue 443](https://github.com/QGEP/QGEP/issues/443); 2; port wizard from QGIS 2 to 3
-1. [issue 464](https://github.com/QGEP/QGEP/issues/464);;
-1. [issue 408](https://github.com/QGEP/QGEP/issues/408);;
+Discussed:  [issue xxx; MK estimation [d]; short description]
+Bugfixes by MK (Backlog):
+1. [Linking picture not working on newly created reaches #392](https://github.com/QGEP/QGEP/issues/392)
+1. [Error when digitize a detailed geometry #454](https://github.com/QGEP/QGEP/issues/454)
+1. [Delete channel when last reach is deleted #466 ](https://github.com/QGEP/QGEP/issues/466);; instead of 143
+1. [Reaches do not connect to wastewater_nodes #443 ](https://github.com/QGEP/QGEP/issues/443); 2; port wizard from QGIS 2 to 3
+1. [Length profile not correct #464](https://github.com/QGEP/QGEP/issues/464);;
+1. [Translation of project file #408](https://github.com/QGEP/QGEP/issues/408);;
 
 Codesprint March 2019
 * [issue 465](https://github.com/QGEP/QGEP/issues/465);;
