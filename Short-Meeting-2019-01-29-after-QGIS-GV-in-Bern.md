@@ -7,7 +7,7 @@ _Present_: Matthias Kuhn (OpenGIS) (MK), Urs Kaufmann (Holinger Thun) (UK), Dani
 Proposals, new labels etc. see directly in each issue  
 Discussed:  [issue xxx; MK estimation [d]; short description]
 Bugfixes by MK (Backlog):
-1. Linking picture not working on newly created reaches #392
+1. Linking picture not working on newly created reaches [#392](https://github.com/QGEP/QGEP/issues/392)
 1. Error when digitize a detailed geometry [#454](https://github.com/QGEP/QGEP/issues/454)
 1. Delete channel when last reach is deleted [#466 ](https://github.com/QGEP/QGEP/issues/466);; instead of 143
 1. Reaches do not connect to wastewater_nodes [#443 ](https://github.com/QGEP/QGEP/issues/443); 2; port wizard from QGIS 2 to 3
