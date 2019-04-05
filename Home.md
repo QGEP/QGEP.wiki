@@ -9,7 +9,7 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 
 ## Meetings
 * Coming: *** Technical meeting [Wednesday June 12th, 29th, 2019](wiki/Meeting-2019-06-12), 9:15, location to be defined**
-* Coming: **Code sprint [Friday March 29th, 2019](wiki/Meeting-2019-03-29), 9:15, Bern**
+* Code sprint [Friday March 29th, 2019](wiki/Meeting-2019-03-29), 9:15, Bern**
 * Technical meeting [Wednesday January 16th, 2019](wiki/Meeting-2019-01-16), 9:15, Bern
 * Technical meeting [Wednesday, October 24th, 2018](wiki/Meeting-2018-10-24), 13:30, Zürich
 * Technical meeting / Code sprint: [Wednesday, August 15th, 2018](wiki/Meeting-2018-08-15), 9:15, Bern
