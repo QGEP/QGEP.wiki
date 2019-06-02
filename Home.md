@@ -53,7 +53,7 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 * [Thursday, May 24 2012](wiki/Meeting-2012-05-24); Zürich, 13:15-16:15
 
 ## Tasks
-see [Task List](wiki/Tasks)
+see [Issue List](https://github.com/QGEP/QGEP/issues)
 
 ## Project Members
 * Kevin André ([SIGE](http://www.sige.ch/), Vevey)
