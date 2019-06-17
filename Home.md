@@ -82,6 +82,7 @@ see [Issue List](https://github.com/QGEP/QGEP/issues)
 * [Nested forms](https://docs.google.com/document/d/1ThnQu3liL-07MGrTFgX7_9PuCS8pTmIH7ZqiHpWND2s/edit)
 
 ## Papers and Presentations:
+* QGIS Anwendertreffen 2019, Olten 13.6.2019 [QGEP / qWat Update](https://www.qgis.ch/de/ressourcen/anwendertreffen/2019/qgep-the-flexible-open-source-tool-for-wastewater-and-gep)
 * Geosummit 2018, [Opensource Fachschale Abwasser und Generelle Entwässerungsplanung - Ein Projekt der QGIS Anwendergruppe Schweiz](https://www.qgis.ch/de/projekte/qgep-abwasserfachschale/qgep-abwasserfachschale-lk-wi-und-gep/view), Flyer
 * QGIS Anwendertreffen 2018, Olten, 18.6.2018 [QGEP – Entwicklungstreiber und Zusammenarbeit mit anderen QGIS-Projekten](https://www.qgis.ch/de/ressourcen/anwendertreffen/2018/qgep-entwicklungstreiber-und-zusammenarbeit-mit-anderen-qgis-projekten)
 * QGIS Anwendertreffen 2017, Universität Bern, 21.6.2017 [QGEP - Status Update](https://www.qgis.ch/de/ressourcen/anwendertreffen/2017/qgep-status-update-2017-stefan-burckhard-and-valentine-arrieta)
