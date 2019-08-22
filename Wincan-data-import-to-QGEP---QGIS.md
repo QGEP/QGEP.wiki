@@ -14,7 +14,7 @@ Wincan Data are the product of inspection companies, providing, videos, images a
 
 Wincan data comes in wincan format which is currently evolving from V8 to VX which requires some adaptation for the people who actually receive these data.
 
-QGEP Data model with additionnal VSA-KEK extension (provided by default with QGEP) is fully supporting inspections and maintenance data like provided from inspection companies :
+QGEP Data model with additionnal VSA-KEK extension (provided by default with QGEP) is **fully supporting inspections** and maintenance data like provided from inspection companies :
 
 ![SIA 405 and VSA KEK on QGEP](https://i.imgur.com/0I0amFG.png)
 
@@ -36,7 +36,7 @@ A QGIS Wincan VX import plugin has [been developped recently](https://github.com
 
 **VSA KEK Import**
 
-Providing  wastewater cadastral data (SIA 405 Interlis) inspection companies should enable these to provide an extended VSA KEK as return product to the communities for easier Wincan integration.
+Providing  wastewater cadastral data (SIA 405 Interlis) inspection companies should enable these to **provide an extended VSA KEK** as return product to the communities for easier Wincan integration.
 
 A number of aspects should be handled or taken care of :
 
