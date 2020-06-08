@@ -3,12 +3,12 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 
 ## QGIS 
 * [Required software versions, check the documentation](http://qgep.github.io/docs/installation-guide/index.html)
-* For [demo project](https://github.com/QGEP/datamodel/releases/): Use QGIS 3.4.x LTR or later. Postgres 9.6.x, 10.x or 11.x (latest releases recommended)
+* For [demo project](https://github.com/QGEP/datamodel/releases/): Use QGIS 3.10.x LTR or later. Postgres 9.6.x, 10.x or 11.x (latest releases recommended)
 * [Plugin-development for QGIS 3](https://github.com/QGEP/qgepplugin/releases) is ready and you can start to use it.
 * With QGIS2 Version 2.18 is needed. Do not go beyond 2.18.14 - plugin ist not stable with later versions and will not be further developed. If you still want to invest in QGIS 2 version please contact us.
 
 ## Meetings
-* Coming **Organizational Meeting in [Friday June 19th,2020](wiki/Meeting-2020-06-19)**  (location open - would someone like to host the meeting, else we arrange it again in Bern)
+* Coming **Organizational Meeting in [Friday June 19th,2020](wiki/Meeting-2020-06-19)**  (online meeting)
 * Coming: **Code sprint [Friday March 6th, 2020](wiki/Meeting-2020-03-06), 9:15 - 16:45 Bern**
 * Organizational Meeting [Tuesday November 12th, 2019](wiki/Meeting-2019-11-12), 9:15 - 12:15 Bern
 * Code sprint with workshops [Wednesday August 21st, 2019](wiki/Meeting-2019-08-21), 9:15 Bern
@@ -86,6 +86,7 @@ see [Issue List](https://github.com/QGEP/QGEP/issues)
 * [Nested forms](https://docs.google.com/document/d/1ThnQu3liL-07MGrTFgX7_9PuCS8pTmIH7ZqiHpWND2s/edit)
 
 ## Papers and Presentations:
+* 
 * QGIS Anwendertreffen 2019, Olten 13.6.2019 [QGEP / qWat Update](https://www.qgis.ch/de/ressourcen/anwendertreffen/2019/qgep-the-flexible-open-source-tool-for-wastewater-and-gep)
 * Geosummit 2018, [Opensource Fachschale Abwasser und Generelle Entwässerungsplanung - Ein Projekt der QGIS Anwendergruppe Schweiz](https://www.qgis.ch/de/projekte/qgep-abwasserfachschale/qgep-abwasserfachschale-lk-wi-und-gep/view), Flyer
 * QGIS Anwendertreffen 2018, Olten, 18.6.2018 [QGEP – Entwicklungstreiber und Zusammenarbeit mit anderen QGIS-Projekten](https://www.qgis.ch/de/ressourcen/anwendertreffen/2018/qgep-entwicklungstreiber-und-zusammenarbeit-mit-anderen-qgis-projekten)
