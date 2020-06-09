@@ -9,7 +9,7 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 
 ## Meetings
 * Coming **Organizational Meeting in [Friday June 19th,2020](wiki/Meeting-2020-06-19)**  (online meeting)
-* Coming: **Code sprint [Friday March 6th, 2020](wiki/Meeting-2020-03-06), 9:15 - 16:45 Bern**
+* Code sprint [Friday March 6th, 2020](wiki/Meeting-2020-03-06), 9:15 - 16:45 Bern
 * Organizational Meeting [Tuesday November 12th, 2019](wiki/Meeting-2019-11-12), 9:15 - 12:15 Bern
 * Code sprint with workshops [Wednesday August 21st, 2019](wiki/Meeting-2019-08-21), 9:15 Bern
 * Organizational meeting [Monday June 3rd, 2019](wiki/Meeting-2019-06-03), 9:15, Bern
