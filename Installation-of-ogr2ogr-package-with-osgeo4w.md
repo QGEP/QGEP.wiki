@@ -14,7 +14,7 @@
 * Download starts and then installation will take place
 ![installation completed](http://www.dabase.ch/imgs/qgep/osgeo4wsetup_022_18082014_104225.jpg)
 
-Open questions: is INTERLIS now allready supported or does it need additional installation?
+
 
 
   
