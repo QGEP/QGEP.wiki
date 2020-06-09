@@ -1,3 +1,6 @@
+This is no longer needed as the QGEP plugin integrates this itself.
+
+
 ## Preparation
 Install the [NetworkX Python Extension] (https://github.com/qgep/QGEP/wiki/Installation-of-NetworkX-extension)
 
