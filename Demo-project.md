@@ -1,4 +1,4 @@
-This page is about a demo project that is able to show the main functionality of QGEP.
+This page is about the [demo project](https://github.com/QGEP/datamodel/releases) that is able to show the main functionality of QGEP. It is shipped with the datamodel of QGEP.
 
 ## Target audience
 The demo is intended as a mean for an assisted demonstration to an interested party.
@@ -22,5 +22,4 @@ People that install the demo are expected to be able to setup QGIS, install an a
 * Video tutorials
 
 ## Further duties
-* develop symbology for catchments (OS and AN)
-* Testing and feedback of testing (OS)
+* develop symbology for catchments
