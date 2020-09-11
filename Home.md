@@ -9,8 +9,8 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 
 ## Meetings
 * Coming **Organizational Meeting [Wednesday December 16th, 2020](wiki/Meeting-2020-12-16)** - 9:15 - 12:15 planned in Bern
-* Coming **Workshop 2 [Friday November 6th, 2020](wiki/Meeting-2020-11-06)** - half day (morning) plus maybe code sprint (afternoon) in Pully
-* Coming **Workshop 1 [Wednesday September 2nd, 2020](wiki/Meeting-2020-09-02)** - full day 9:15 - 16:15 in Bern
+* Coming **Workshop 2 [Friday November 6th, 2020](wiki/Meeting-2020-11-06)** - half day (morning) plus code sprint (afternoon) in [Pully, Maison Puillèrane, rue de Prieuré 1](https://www.google.ch/maps/place/Maison+Pulli%C3%A9rane/@46.5095744,6.6592211,17z/data=!3m1!4b1!4m5!3m4!1s0x478c2fa9e13d35c5:0xd640c70c32b35f60!8m2!3d46.5095744!4d6.6614098)
+* Workshop 1 [Wednesday September 2nd, 2020](wiki/Meeting-2020-09-02)** - full day 9:15 - 16:15 in Bern
 * Organizational Meeting in [Friday June 19th,2020](wiki/Meeting-2020-06-19)  (online meeting)
 * Code sprint [Friday March 6th, 2020](wiki/Meeting-2020-03-06), 9:15 - 16:45 Bern
 * Organizational Meeting [Tuesday November 12th, 2019](wiki/Meeting-2019-11-12), 9:15 - 12:15 Bern
