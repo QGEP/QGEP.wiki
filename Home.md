@@ -64,11 +64,12 @@ see [Issue List](https://github.com/QGEP/QGEP/issues)
 
 ## Project Members
 * Kevin André ([SIGE](http://www.sige.ch/), Vevey)
-* Valerie Arietta ([geoconseils S.A.](http://www.geoconseils.ch)), Colombier)
+* Valentine Arietta ([geoconseils S.A.](http://www.geoconseils.ch)), Colombier)
 * Stefan Burckhardt _Project Coordinator_ ([SJiB](http://www.sjib.ch), Zürich)
 * Florian Drändle ([Gruner AG](https://www.gruner.ch), Basel)
 * Konradin Fischer ([Fischer Ingenieure AG](http://www.fischering.ch/), Arbon)
 * Daniel Gnerre ([Vevey](http://www.vevey.ch))
+* Luis Teba / Arnaud Poncet-Montanges ([Ville de Pully](https://www.pully.ch))
 * Daniel Hollenweger ([Triform SA](http://www.triform.ch))
 * Max Loriol ([geoconseils S.A.](http://www.geoconseils.ch)), Colombier)
 * Urs Kaufmann ([Holinger](http://www.holinger.com/index.php?id=1458), Thun)
