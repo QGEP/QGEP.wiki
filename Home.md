@@ -8,8 +8,11 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 * With QGIS2 Version 2.18 is needed. Do not go beyond 2.18.14 - plugin ist not stable with later versions and will not be further developed. If you still want to invest in QGIS 2 version please contact us.
 
 ## Meetings
-* Coming **Organizational Meeting [Wednesday December 16th, 2020](wiki/Meeting-2020-12-16)** - 9:15 - 12:15 planned in Bern
-* Coming **Workshop 2 [Friday November 6th, 2020](wiki/Meeting-2020-11-06)** - half day (morning) plus code sprint (afternoon) in [Pully, Maison Puillèrane, rue de Prieuré 1](https://www.google.ch/maps/place/Maison+Pulli%C3%A9rane/@46.5095744,6.6592211,17z/data=!3m1!4b1!4m5!3m4!1s0x478c2fa9e13d35c5:0xd640c70c32b35f60!8m2!3d46.5095744!4d6.6614098)
+* Organizational Meeting [Wednesday June 30th, 2020](wiki/Meeting-2021-06-30)** - 9:15 - 12:15 online?
+* Coming **Workshop 4 [Tuesday May 25th, 2021](wiki/Meeting-2021-05-25)** - 9:15 - 12:15 online?
+* Coming **Workshop 3 [Friday March 19th, 2021](wiki/Meeting-2021-03-15)** - 9:15 - 12:15 and Code sprint (13:30 - 16:30) online
+* Organizational Meeting [Wednesday December 16th, 2020](wiki/Meeting-2020-12-16)** - 9:15 - 12:15 online
+* Workshop 2 [Friday November 6th, 2020](wiki/Meeting-2020-11-06)** - half day (morning) plus code sprint (afternoon) in [Pully, Maison Puillèrane, rue de Prieuré 1](https://www.google.ch/maps/place/Maison+Pulli%C3%A9rane/@46.5095744,6.6592211,17z/data=!3m1!4b1!4m5!3m4!1s0x478c2fa9e13d35c5:0xd640c70c32b35f60!8m2!3d46.5095744!4d6.6614098)
 * Workshop 1 [Wednesday September 2nd, 2020](wiki/Meeting-2020-09-02)** - full day 9:15 - 16:15 in Bern
 * Organizational Meeting in [Friday June 19th,2020](wiki/Meeting-2020-06-19)  (online meeting)
 * Code sprint [Friday March 6th, 2020](wiki/Meeting-2020-03-06), 9:15 - 16:45 Bern
@@ -92,8 +95,8 @@ see [Issue List](https://github.com/QGEP/QGEP/issues)
 * [Nested forms](https://docs.google.com/document/d/1ThnQu3liL-07MGrTFgX7_9PuCS8pTmIH7ZqiHpWND2s/edit)
 
 ## Papers and Presentations:
-* 
-* QGIS Anwendertreffen 2019, Olten 13.6.2019 [QGEP / qWat Update](https://www.qgis.ch/de/ressourcen/anwendertreffen/2019/qgep-the-flexible-open-source-tool-for-wastewater-and-gep)
+* QGIS GV2020, Bern 30.1.2020 [QGEP / qwat Projektupdate](https://www.qgis.ch/de/verein/generalversammlung/generalversammlung-2020)
+* QGIS Anwendertreffen 2019, Olten 13.6.2019 [QGEP / qwat Update](https://www.qgis.ch/de/ressourcen/anwendertreffen/2019/qgep-the-flexible-open-source-tool-for-wastewater-and-gep)
 * Geosummit 2018, [Opensource Fachschale Abwasser und Generelle Entwässerungsplanung - Ein Projekt der QGIS Anwendergruppe Schweiz](https://www.qgis.ch/de/projekte/qgep-abwasserfachschale/qgep-abwasserfachschale-lk-wi-und-gep/view), Flyer
 * QGIS Anwendertreffen 2018, Olten, 18.6.2018 [QGEP – Entwicklungstreiber und Zusammenarbeit mit anderen QGIS-Projekten](https://www.qgis.ch/de/ressourcen/anwendertreffen/2018/qgep-entwicklungstreiber-und-zusammenarbeit-mit-anderen-qgis-projekten)
 * QGIS Anwendertreffen 2017, Universität Bern, 21.6.2017 [QGEP - Status Update](https://www.qgis.ch/de/ressourcen/anwendertreffen/2017/qgep-status-update-2017-stefan-burckhard-and-valentine-arrieta)
