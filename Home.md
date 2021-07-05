@@ -8,7 +8,7 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 * With QGIS2 Version 2.18 is needed. Do not go beyond 2.18.14 - plugin ist not stable with later versions and will not be further developed. If you still want to invest in QGIS 2 version please contact us.
 
 ## Meetings
-*Next Meeting* - to be defined
+* *Next Meeting* - to be defined
 * Organizational Meeting [Wednesday June 30th, 2020](wiki/Meeting-2021-06-30) - 9:15 - 12:30
 * Workshop 4 [Tuesday May 25th, 2021](wiki/Meeting-2021-05-25)** - 9:15 - 12:00 and 13:30 - 15:45 
 * Workshop 3 [Friday March 19th, 2021](wiki/Meeting-2021-03-15)** - 9:15 - 12:15 and Code sprint (13:30 - 16:30) online
