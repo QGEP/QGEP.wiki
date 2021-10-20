@@ -14,7 +14,7 @@ Urs Kaufmann (Holinger Thun) (UK), Saeid Rezvani (Sutter Ingenieur- und Planungs
 Excused:
 Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Stefan Burckhardt (SJiB) (SB)
 
-# Organizational:
+# Organizational
 * The newly formed TEKSI Technical group will meet every second Tuesday of the month in the afternoon (13:30-15:00)
 
 # Focus
