@@ -9,8 +9,9 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 
 ## Meetings
 * *Next Meeting* - to be defined
-* Organizational Meeting [Wednesday June 30th, 2020](wiki/Meeting-2021-06-30) - 9:15 - 12:30 Bern
-* Workshop 4 [Tuesday May 25th, 2021](wiki/Meeting-2021-05-25)** - 9:15 - 12:00 and 13:30 - 15:45 onlie
+* Technical Group Meeting [Friday October 15th, 2021](wiki/Meeting-2021-10-15) - 13:30 - 15:00 online
+* Organizational Meeting [Wednesday June 30th, 2021](wiki/Meeting-2021-06-30) - 9:15 - 12:30 Bern
+* Workshop 4 [Tuesday May 25th, 2021](wiki/Meeting-2021-05-25)** - 9:15 - 12:00 and 13:30 - 15:45 online
 * Workshop 3 [Friday March 19th, 2021](wiki/Meeting-2021-03-15)** - 9:15 - 12:15 and Code sprint (13:30 - 16:30) online
 * Organizational Meeting [Wednesday December 16th, 2020](wiki/Meeting-2020-12-16)** - 9:15 - 12:15 online
 * Workshop 2 [Friday November 6th, 2020](wiki/Meeting-2020-11-06)** - half day (morning) plus code sprint (afternoon) online due to Covid-19
