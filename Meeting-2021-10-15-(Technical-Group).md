@@ -37,4 +37,5 @@ Important details to check during development are :
 * None
 
 # Next dates: 
-* [to be defined](https://github.com/QGEP/QGEP/wiki/Next-meeting-agenda-draft)
+* 14.12.2021 13:30 - 15
+
