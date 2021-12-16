@@ -19,7 +19,7 @@ Excused:
 * The newly formed TEKSI Technical group will meet every second Tuesday of the month in the afternoon (13:30-15:00) also in 2022 (starting in February)
 * Bring up topics the month before so preparation can be done
 * With the new TEKSI process it needs an organization (service provider) that takes the lead in getting the idea for a new feature and develop it to detailed feature request, presenting it here and then also do the tests when a feature has been developed and shipped out.
-See https://www.teksi.ch/code-des-bonnes-pratiques/ -> Annexes
+See https://www.teksi.ch/code-des-bonnes-pratiques/ -> Annexe Processus : demande de fonctionnalités (maintenance évolutive) / Anhang Prozess: Neue Funktionen implementieren
 
 
 # Focus
