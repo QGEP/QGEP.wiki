@@ -42,8 +42,8 @@ PZ has presented to the technical group their need for a better user information
 * The idea will be compiled to detailed feature request by PZ (SB will send him a template for it) so that it can be proposed to the QGIS user group meeting for sponsoring. 
 
 # Outlook on possible issues to discuss in 2022 (prioritized)
-* Qwat datamodel – further development based on [NGDI 20-18 final report (especially linked annexes)](https://www.geo.admin.ch/content/geo-internet/de/about-swiss-geoportal/task-and-responsabilities/ngdi-funds/_jcr_content/contentPar/accordion/accordionItems/346_1589792279400/accordionPar/downloadlist_56499733/downloadItems/160_1637566620714.download/Schlussbericht NGDI 20-18 Echange de donn%C3%A9es sur les mod%C3%A8les standard.pdf) - interest to discuss user needs by PZ, qwat members, Cyril Meder. KA will cette a date for a special meeting
-* Migration Release 2015 -> 2020 VSA-DSS – when, how, … - interest by UK, SB
+* Qwat datamodel – further development based on [NGDI 20-18 final report especially linked annexes](https://www.geo.admin.ch/content/geo-internet/de/about-swiss-geoportal/task-and-responsabilities/ngdi-funds/_jcr_content/contentPar/accordion/accordionItems/346_1589792279400/accordionPar/downloadlist_56499733/downloadItems/160_1637566620714.download/Schlussbericht%20NGDI%2020-18%20Echange%20de%20donn%C3%A9es%20sur%20les%20mod%C3%A8les%20standard.pdf) - interest to discuss user needs by PZ, qwat members, Cyril Meder. KA will cette a date for a special meeting
+* Migration Release 2015 -> 2020 VSA-DSS – when, how, … - interest by UK, SB, SR
 * Open issues (155) – setting priorities
 * Extension log_cards (Stammkarte)
 * Extension measures (Massnahmen)
@@ -52,6 +52,6 @@ PZ has presented to the technical group their need for a better user information
 
 
 # Next dates: 
-* 26.1.2022 9:15 - 16:30
-* 8.2.2022 13:30 - 15 Technical Group
+* [26.1.2022 Organizational & User Meeting Wednesday 9:15 - 16:30 Bern](https://github.com/QGEP/QGEP/wiki/Meeting-2022-01-26)
+* [8.2.2022 13:30 - 15 Technical Group](https://github.com/QGEP/QGEP/wiki/Meeting-2022-02-08-(Technical-Group))
 
