@@ -8,16 +8,16 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 * With QGIS2 Version 2.18 is needed. Do not go beyond 2.18.14 - plugin ist not stable with later versions and will not be further developed. If you still want to invest in QGIS 2 version please contact us.
 
 ## Meetings
-* Technical Group Meeting [Tuesday February 8th, 2021](wiki/Meeting-2022-02-08-(Technical-Group)) - 13:30 - 15:00 online
-* Organizational & User Meeting [Wednesday January 26th, 2021](wiki/Meeting-2022-01-26) - 9:15 - 16:30 Bern
+* Technical Group Meeting [Tuesday February 8th, 2022](wiki/Meeting-2022-02-08-(Technical-Group)) - 13:30 - 15:00 online
+* Organizational & User Meeting [Wednesday January 26th, 2022](wiki/Meeting-2022-01-26) - 9:15 - 16:30 Bern
 * Technical Group Meeting [Tuesday December 14th, 2021](wiki/Meeting-2021-12-14-(Technical-Group)) - 13:30 - 15:00 online
-* Technical Group Meeting [Tuesday November 9th, 2021]13:30 - 15:00 online was canceled
+* Technical Group Meeting [Tuesday November 9th, 2021]13:30 - 15:00 online - cancelled
 * Technical Group Meeting [Friday October 15th, 2021](wiki/Meeting-2021-10-15-(Technical-Group)) - 13:30 - 15:00 online
 * Organizational Meeting [Wednesday June 30th, 2021](wiki/Meeting-2021-06-30) - 9:15 - 12:30 Bern
 * Workshop 4 [Tuesday May 25th, 2021](wiki/Meeting-2021-05-25)** - 9:15 - 12:00 and 13:30 - 15:45 online
 * Workshop 3 [Friday March 19th, 2021](wiki/Meeting-2021-03-15)** - 9:15 - 12:15 and Code sprint (13:30 - 16:30) online
 * Organizational Meeting [Wednesday December 16th, 2020](wiki/Meeting-2020-12-16)** - 9:15 - 12:15 online
-* Workshop 2 [Friday November 6th, 2020](wiki/Meeting-2020-11-06)** - half day (morning) plus code sprint (afternoon) online due to Covid-19
+* Workshop 2 [Friday November 6th, 2020](wiki/Meeting-2020-11-06)** - half day (morning) plus code sprint (afternoon) online
 * Workshop 1 [Wednesday September 2nd, 2020](wiki/Meeting-2020-09-02)** - full day 9:15 - 16:15 in Bern
 * Organizational Meeting in [Friday June 19th,2020](wiki/Meeting-2020-06-19)  (online meeting)
 * Code sprint [Friday March 6th, 2020](wiki/Meeting-2020-03-06), 9:15 - 16:45 Bern
@@ -73,12 +73,12 @@ see [Issue List](https://github.com/QGEP/QGEP/issues)
 ## Project Members
 * Kevin André ([SIGE](http://www.sige.ch/), Vevey)
 * Valentine Arietta ([geoconseils S.A.](http://www.geoconseils.ch)), Colombier)
+* Moritz Brennecke ([Triform SA](http://www.triform.ch))
 * Stefan Burckhardt _Project Coordinator_ ([SJiB](http://www.sjib.ch), Zürich)
 * Florian Drändle ([Gruner AG](https://www.gruner.ch), Basel)
 * Konradin Fischer ([Fischer Ingenieure AG](http://www.fischering.ch/), Arbon)
 * Daniel Gnerre ([Vevey](http://www.vevey.ch))
 * Luis Teba / Arnaud Poncet-Montanges ([Ville de Pully](https://www.pully.ch))
-* Daniel Hollenweger ([Triform SA](http://www.triform.ch))
 * Max Loriol ([geoconseils S.A.](http://www.geoconseils.ch)), Colombier)
 * Urs Kaufmann ([Holinger](http://www.holinger.com/index.php?id=1458), Thun)
 * Matthias Kuhn _Technical Advisor_ ([OPENGIS.ch](http://www.opengis.ch/), Thun)
@@ -91,7 +91,6 @@ see [Issue List](https://github.com/QGEP/QGEP/issues)
 * Denis Rouzaud (_Developer and Programmer_ [OpenGIS](http://www.opengis.ch/))
 * Maxime Trolliet ([Prilly](http://www.prilly.ch/travaux/))
 * Dominique Zürcher ([Lausanne](http://www.lausanne.ch))
-
 * Horst Düster / Marco Hugentobler ([Sourcepole](http://www.sourcepole.ch), Zürich)
 
 ## Documents
