@@ -29,4 +29,4 @@ Nous voulions également savoir si vous seriez intéressés par une retransmissi
 ![openissuesswmm](https://user-images.githubusercontent.com/1265865/161275989-6453df50-48db-4dd9-a8d9-71fc1ffe77dd.png)
 - [Release management](https://github.com/QGEP/QGEP/discussions/732) - please read discussion input ahead of meeting
 
-Next meeting: [May 10th, 2022](wiki/Meeting-2022-05-10-(Technical-Group))
+Next meeting: [May 10th, 2022](https://github.com/QGEP/QGEP/wiki/Meeting-2022-05-10-(Technical-Group))
