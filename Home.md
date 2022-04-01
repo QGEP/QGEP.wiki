@@ -9,6 +9,7 @@ QGEP project is a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/p
 
 ## Meetings
 * TEKSI association founding meeting [Tuesday February 8th, 2022](wiki/Meeting-2022-05-25)) - 10:15 - 12:00 Pully
+* Technical Group Meeting [Tuesday May 10th, 2022](wiki/Meeting-2022-05-10-(Technical-Group)) - 13:30- 15:00 online
 * Technical Group Meeting [Tuesday April 12th, 2022](wiki/Meeting-2022-04-12-(Technical-Group)) - 13:30 - 15:00 online
 * Technical Group Meeting [Tuesday February 8th, 2022](wiki/Meeting-2022-02-08-(Technical-Group)) - 13:30 - 15:00 online
 * Organizational & User Meeting [Wednesday January 26th, 2022](wiki/Meeting-2022-01-26) - 9:15 - 16:30 Bern
