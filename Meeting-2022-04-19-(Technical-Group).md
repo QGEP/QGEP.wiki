@@ -1,4 +1,4 @@
-# Agenda Tuesday April 12th, 2022
+# Agenda Tuesday April 19th, 2022 (postphoned from 12.4)
 
 Focus: Technical Group Meeting 
 
