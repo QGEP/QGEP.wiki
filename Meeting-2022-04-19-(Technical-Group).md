@@ -28,5 +28,9 @@ Nous voulions également savoir si vous seriez intéressés par une retransmissi
 - SWMM bug fixing and further developments - use this as practical application: https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ASWMM
 ![openissuesswmm](https://user-images.githubusercontent.com/1265865/161275989-6453df50-48db-4dd9-a8d9-71fc1ffe77dd.png)
 - [Release management](https://github.com/QGEP/QGEP/discussions/732) - please read discussion input ahead of meeting
+- Timetable for VSA-DSS Version 2020 and QGEP: better earlier than later (what are we waiting for?). Discussion point to take in: Could datamodel also be built object oriented instead of relational (only class cover with all attributes instead of structure_part and cover etc. INTERLIS 2 is like that. Pro/con)
+- Export Text in to Interlis: Step 1 is than with QGIS 3.24. Step 2 should be done soon
+- Export is possible for SIA405. Next Step: Export VSA-DSS 
+
 
 Next meeting: [May 10th, 2022](https://github.com/QGEP/QGEP/wiki/Meeting-2022-05-10-(Technical-Group))
