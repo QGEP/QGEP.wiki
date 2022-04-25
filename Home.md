@@ -1,7 +1,7 @@
 # TEKSI Wastewater module (QGEP Project)
 
 ## About
-TEKSI Wastewater Module is an open source project sponsored by engineering offices and communities to provide some tools to manage wastewater networks and water/wastewater evacuation plans. Water/wastewater evacuation plans (swiss PGEE - GEP) are essential tools in Switzerland (legal and strategic tools). It is based on a QGIS / Postgis solution. It was initially a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/projects/qgep-waste-water-module/current-development) and was originally called QGEP project.
+TEKSI Wastewater Module is an open source project sponsored by engineering offices and communities to provide some tools to manage wastewater networks and water/wastewater evacuation plans. Water/wastewater evacuation plans (swiss PGEE - GEP) are essential tools in Switzerland (legal and strategic tools). It is based on a QGIS / Postgis solution. It was initially a project of the [Swiss QGIS User Group](http://www.qgis.ch/en/projects/qgep-waste-water-module/current-development) and called QGEP project.
 
 More can be found here : https://www.teksi.ch/
 
